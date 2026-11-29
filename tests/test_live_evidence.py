@@ -605,7 +605,7 @@ def test_collect_cli_exits_zero_on_a_skipped_snapshot() -> None:
 
 def test_collect_rejects_unknown_assignment(tmp_path: Path) -> None:
     with pytest.raises(LiveEvidenceError, match="unknown assignment"):
-        collect_github_evidence("A9", TEAM, tmp_path, runner=FakeGh({}))
+        collect_github_evidence("A10", TEAM, tmp_path, runner=FakeGh({}))
 
 
 def test_collect_raises_on_gh_failures_and_invalid_json(tmp_path: Path) -> None:

@@ -210,6 +210,31 @@ ASSIGNMENT_CONFIG: dict[str, dict] = {
         },
         "semantic_dimensions": ["Results", "Configuration", "Plan", "Customer loop", "Publication"],
     },
+    "A9": {
+        "week": 9,
+        "course_commit": "33e889a8617d04a1c31c4ab395c75cf15224ad4e",
+        "primary_index": "reports/week-09/README.md",
+        "week_window_start": "2026-11-20T00:00:00+03:00",
+        "issue_cutoff": "2026-11-29T23:59:59+03:00",
+        "segment_defs": {
+            1: {"name": "Sprint plan and milestones"},
+            2: {"name": "Backlog refinement and task scheduling"},
+            3: {"name": "UAT definitions and index"},
+            4: {"name": "Sprint 9 review script"},
+            5: {"name": "Sprint 9 review and UAT runs"},
+            6: {"name": "Meeting report, decisions, and transcript"},
+            7: {"name": "UAT results and run history"},
+            8: {"name": "Quality plan results"},
+            9: {"name": "Threshold review"},
+            10: {"name": "Handoff preparation"},
+            11: {"name": "REL-09 release"},
+            12: {"name": "Sprint close and issue disposition"},
+            13: {"name": "Retrospective"},
+            14: {"name": "Week report and submission"},
+            15: {"name": "AI usage"},
+        },
+        "semantic_dimensions": ["Results", "Handoff", "Plan", "Customer loop", "Publication"],
+    },
 }
 
 FEEDBACK_ROOT = "itpd-assignments-feedback"

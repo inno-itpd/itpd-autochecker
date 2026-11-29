@@ -275,7 +275,7 @@ The collector writes `issues/<n>.timeline.json` and rebuilds `evidence.sqlite`, 
 8. Resolve the authoritative snapshot with `docs/grading-policy.md#submission-and-snapshot-rules`, reading `sha`, `repo`, `commit_exists`, `on_main`, `on_main_status`, `snapshot_time`, `snapshot_fetched`, `permalink_week`, `expected_week`, and `permalink_week_mismatch` from `pdf-info.json`.
    - When `sha` is `null`, `commit_exists` is false, or `snapshot_fetched` is false, stop repository-dependent checks and say so.
    - When `permalink_week_mismatch` is true, the PDF permalink names a different week than `expected_week`.
-     That is a submission shortfall in S12 (the week-report-and-submission segment; S8 in A1 and S9 in A2), and the fetcher has already stopped before the commit check and the snapshot fetch.
+     That is a submission shortfall in the assignment's week-report-and-submission segment, which `{ASSIGNMENT_DIR}/grading_prompt.md` names, and the fetcher has already stopped before the commit check and the snapshot fetch.
      The snapshot still governs every file check once it is fetched, so request the right permalink from the operator and rerun the fetcher with `--permalink` instead of grading the wrong-week target.
    - Fallback check: `gh api repos/<org>/<repo>/commits/<sha> --jq .sha`.
 9. Only when the fetcher could not fetch the snapshot, do it by hand into an empty directory, so files from an earlier fetch do not remain:
