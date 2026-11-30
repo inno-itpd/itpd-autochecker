@@ -207,6 +207,70 @@ def test_a9_prompt_carries_the_config_issue_cutoff() -> None:
     assert ASSIGNMENT_CONFIG["A9"]["week_window_start"] in text
 
 
+def test_a9_prompt_asks_the_three_permission_questions() -> None:
+    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    assert "five permission questions" not in text
+    assert "The first agenda part asks the three permission questions" in text
+    assert "The three permission questions are per meeting" in text
+    requirement = ROOT / "A9" / "itpd" / "requirements" / "customer-meetings-requirements.md"
+    if requirement.exists():
+        assert "three separate permission questions" in requirement.read_text(encoding="utf-8")
+
+
+def test_a9_collector_commands_keep_issue_fields_a_separate_mode() -> None:
+    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    commands = [
+        line
+        for line in text.splitlines()
+        if "collect_github_evidence.py" in line and "--issue-fields" in line
+    ]
+    assert commands, "the prompt no longer shows the issue-fields command"
+    for line in commands:
+        for combined in ("--issues", "--paths", "--timelines", "--summary"):
+            assert combined not in line, line
+
+
+def test_a9_raw_issue_fallback_uses_the_gh_field_names() -> None:
+    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    lines = text.splitlines()
+    start = next(index for index, line in enumerate(lines) if "gh issue list" in line)
+    command = " ".join(lines[start : start + 2])
+    assert "issueType" in command
+    assert ",type," not in command
+
+
+def test_a9_threshold_projection_matches_both_field_styles() -> None:
+    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    command = next(
+        line
+        for line in text.splitlines()
+        if "rg -n" in line and "threshold-of-success.md" in line
+    )
+    match = re.search(r'rg -n "([^"]+)"', command)
+    assert match is not None, command
+    pattern = re.compile(match.group(1))
+    for line in (
+        "## TOS-01 – Simple Python Plugin Development",
+        "- **Status:** Missed",
+        "**Status:** Open – pending customer agreement",
+        "- **Measure:** 10 clients for 30 minutes",
+        "- **Outcome:** the measure was met",
+        "- **Changed:** the bar moved",
+        "- **Dropped:** 2026-11-29",
+    ):
+        assert pattern.search(line), line
+    assert pattern.search("The **Status:** is unknown") is None
+
+
+def test_a9_milestone_close_belongs_to_s12() -> None:
+    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    s11 = next(line for line in text.splitlines() if line.startswith("S11 owns "))
+    s12 = next(line for line in text.splitlines() if line.startswith("S12 owns "))
+    assert "milestone's close" not in s11
+    assert "milestone's close" in s12
+    assert "the milestone's close and the issues in it are S12's" in text
+
+
 @pytest.mark.parametrize("assignment", sorted(ASSIGNMENT_CONFIG))
 def test_prompt_carries_the_pinned_course_commit(assignment: str) -> None:
     text = (ROOT / assignment / "grading_prompt.md").read_text(encoding="utf-8")

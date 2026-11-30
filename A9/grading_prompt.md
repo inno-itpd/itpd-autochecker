@@ -88,7 +88,7 @@ The segments, in order:
 
 ### Segment overview
 
-Every checklist item and every coverage-table row, or named part of a row, of `assignment-9.md` maps to exactly one segment, and a shortfall is reported only in the segment that owns it.
+Every coverage-table row, or named part of a row, and every checklist item, or named part of a checklist item, of `assignment-9.md` has one owning segment; a checklist item quoted by several rows is judged part by part, and a shortfall is reported only in the segment that owns the part.
 
 | Segment | Covers |
 |---------|--------|
@@ -99,13 +99,13 @@ Every checklist item and every coverage-table row, or named part of a row, of `a
 | S5: Sprint 9 review and UAT runs | Part 3 items 2 and 3; the Sprint 9 UAT run row; the checklist item "Meeting report records the reviewed build, UAT outcomes with their runners, decisions, and follow-up on earlier action points and questions, with a transcript or the reason there is none" |
 | S6: Meeting report, decisions, and transcript | Part 3 item 4; the Meeting report and Meeting transcript rows; the checklist item "Meeting report records the reviewed build, UAT outcomes with their runners, decisions, and follow-up on earlier action points and questions, with a transcript or the reason there is none" |
 | S7: UAT results and run history | Part 4 item 1's UAT half; the UAT record and Sprint 9 UAT run rows; the checklist item "UAT index, run history and threshold goals updated, `REL-09` published and recorded, and Sprint 9 closed with actual velocity, retrospective and AI usage" |
-| S8: Quality plan results | Part 3 item 3's recorded quality plan discussion, Assignment Report In The Repository item 2, and the quality-plan-results requirement; the quality and threshold findings part of the summary |
-| S9: Threshold review | Part 4 item 1's threshold half, Assignment Report In The Repository item 3, and the threshold-review requirement; the quality and threshold findings part of the summary |
+| S8: Quality plan results | Part 3 item 3's recorded quality plan discussion, Assignment Report In The Repository item 2, and the quality-plan-results requirement |
+| S9: Threshold review | Part 4 item 1's threshold half, Assignment Report In The Repository item 3, and the threshold-review requirement |
 | S10: Handoff preparation | Part 3 item 3's handoff-expectations question, Assignment Report In The Repository item 4; the handoff-preparation part of the checklist item "Week 9 report includes the summary, quality plan results, threshold review, handoff preparation and evidence links" |
 | S11: REL-09 release | Part 4 item 2; the `REL-09` row; the checklist item "UAT index, run history and threshold goals updated, `REL-09` published and recorded, and Sprint 9 closed with actual velocity, retrospective and AI usage" |
 | S12: Sprint close and issue disposition | Part 4 item 4's unfinished-issue return and milestone close, and the actual-velocity half of Part 4 item 3; the Sprint plan row's close |
 | S13: Retrospective | Part 4 item 3's retrospective; the Sprint retrospective row; the checklist item "UAT index, run history and threshold goals updated, `REL-09` published and recorded, and Sprint 9 closed with actual velocity, retrospective and AI usage" |
-| S14: Week report and submission | Assignment Report In The Repository items 1, 5–9 and Assignment Report On Moodle; the Submission Procedure; the summary and evidence-links parts of the checklist item "Week 9 report includes the summary, quality plan results, threshold review, handoff preparation and evidence links", the checklist item "Moodle PDF includes the private access details, deletion plan and review evidence", and the checklist item "PDF and ZIP snapshot submitted with a permalink to the same `main` commit" |
+| S14: Week report and submission | Assignment Report In The Repository items 1, 5–9 and Assignment Report On Moodle; the Submission Procedure; the summary and evidence-links parts of the checklist item "Week 9 report includes the summary, quality plan results, threshold review, handoff preparation and evidence links", the checklist item "Moodle PDF includes the private access details, deletion plan and review evidence", and the PDF part of the checklist item "PDF and ZIP snapshot submitted with a permalink to the same `main` commit" |
 | S15: AI usage | Part 4 item 3's AI usage report; the AI usage row; the checklist item "UAT index, run history and threshold goals updated, `REL-09` published and recorded, and Sprint 9 closed with actual velocity, retrospective and AI usage" |
 
 The coverage-table rows map to the segment that judges the artifact in the row.
@@ -113,8 +113,8 @@ Whether the table has each row, and whether each row links, is judged in S14.
 S8 owns the `## Quality plan results` section and its table, S9 owns the `## Threshold review` section, and S10 owns the `## Handoff preparation` section; S14 owns the summary, the coverage table, the contribution table, the repository evidence, the deviations, the privacy line, and the Moodle PDF.
 S3 owns the UAT definitions and S7 their run history; S5 owns the review at which the runs happened, and S6 the report that records them.
 S10 owns the handoff preparation, including the report's `## Handoff preparation` section.
-S11 owns the tag, its protection, the release body, the changelog, the plan's block, and the milestone's close.
-S12 owns the actual velocity and the unfinished issues' disposition, and S13 the retrospective.
+S11 owns the tag, its protection, the release body, the changelog, and the plan's block.
+S12 owns the actual velocity, the unfinished issues' disposition, and the milestone's close, and S13 the retrospective.
 
 ## Status guide
 
@@ -150,10 +150,10 @@ Recommended items and the What Good Looks Like points are quality notes for the 
 **What does not count:**
 
 - `### SPRINT-09` still carrying its provisional goal, a goal that is a task list, or a goal that names the sprint's artifacts instead of a result.
-- A missing `**Due:**`, a due date other than `2026-11-29`, or a `**Sprint Backlog:**` link to an issue list, the GitHub project, or a milestone that is not the sprint's.
+- A missing `**Due:**`, a due date other than `2026-11-29` apart from the `2026-11-28` caveat in the guardrails, or a `**Sprint Backlog:**` link to an issue list, the GitHub project, or a milestone that is not the sprint's.
 - A planned velocity copied from `SPRINT-08`, guessed, or computed from the UAT, handoff, quality-plan, or other task work.
 - `**Planned Velocity:**` added after the sprint closed, or a figure that counts a story the sprint did not have at planning.
-- A missing GitHub milestone, a due date that is not the syllabus deadline, or a scheduled product story that is absent from the milestone.
+- A missing GitHub milestone, a due date that is not the syllabus deadline apart from the `2026-11-28` caveat, or a scheduled product story that is absent from the milestone.
 - `SPRINT-10` with a missing provisional goal, a missing `**Due:**`, a missing empty `#### REL-10`, or a `**Due:**` other than `2026-12-06`.
 - A duplicate `SPRINT-10` milestone created.
 - An `MLS-nn` run invented to cover `SPRINT-10`.
@@ -172,7 +172,8 @@ Recommended items and the What Good Looks Like points are quality notes for the 
 - The plan's Week 3 to Week 8 parts — its milestones, its older sprints, and `REL-03` to `REL-08` — are not re-graded; this segment judges `SPRINT-09` and `SPRINT-10` and the sprint milestones' due dates.
 - Velocity is computed by hand from the `Story Points` values, because a single-select field holds one option and cannot be added up.
 - The planned velocity is the product stories selected at planning; when a story moves out during the sprint, the move is judged from the issues in S2 and the actual velocity in S12.
-- The GitHub milestone's due date is the week's hard deadline; the milestone's close and the issues in it are S11's and S12's.
+- The GitHub milestone's due date is the week's hard deadline; the milestone's close and the issues in it are S12's.
+- `SPRINT-09` is due `2026-11-29`; a plan or milestone that still carries `2026-11-28` from Week 8's published schedule is a caveat in `**Evidence:**`, never a shortfall, because Assignment 8 told teams that date. The A9 deadline remains `2026-11-29`.
 - `SPRINT-09` is the review week's sprint and may carry only tasks, so a planned velocity of `0` is correct and is never a shortfall.
 - `SPRINT-10`'s `**Sprint Backlog:**` appears only once the sprint has issues, and that is Week 10's planning; its absence while the milestone is empty is correct.
 - The empty `#### REL-10` is the heading alone with nothing under it, per the release rule for an unpublished release.
@@ -330,9 +331,9 @@ Recommended items and the What Good Looks Like points are quality notes for the 
 **Guardrails:**
 
 - The script is preparation; what the meeting actually produced is the report, judged in S6.
-- A formatting-only change after the meeting is allowed, and a script edited for substance after the meeting is S6's shortfall, not a reason to re-grade the review in S4.
+- A formatting-only change after the meeting is allowed, and a script edited for substance after the meeting is this segment's shortfall; it never changes the review's own status, which S5 judges.
 - A later meeting's script needs one rewrite, not the kickoff's per-area minimum; the number of questions follows the target.
-- The five permission questions are per meeting and are never carried over; the agenda must ask them again.
+- The three permission questions are per meeting and are never carried over; the agenda must ask them again.
 - The script's prose, the allocation of the planned 30 or 60 minutes, and the order within a part are the team's; the criteria are the sections, the order, the permission questions, the read-back, the content the review has to settle, and the rewrite.
 - The in-person requirement is the final reviews' rule: both final reviews require a live, in-person meeting, and the written fallback does not apply.
 - A script that is present but thin is `partial`, never `missing`, when it carries the target and the agenda.
@@ -424,7 +425,7 @@ Recommended items and the What Good Looks Like points are quality notes for the 
 - When the customer refused publication, the transcript is not committed and the report says so; when the meeting was held in writing, the written exchange is the transcript.
 - The report is the team's own account in its own words, not a line-by-line restatement of the transcript, and not a tool's output pasted in unchecked.
 - The report is the record of the meeting and is not rewritten afterwards, apart from a formatting-only change.
-- The report claims no UAT result, threshold outcome, or story verdict that the UAT record and the testing plan do not record.
+- The report claims no UAT result, threshold outcome, or story verdict that its cited artifact does not carry: the UAT record for a run, `docs/threshold-of-success.md` for a goal's status, and `docs/decisions.md` for a `DEC-nnn` and a story verdict.
 
 **What does not count:**
 
@@ -539,7 +540,7 @@ Recommended items and the What Good Looks Like points are quality notes for the 
 - A `Fails` row keeps its last check, a `Not verified` row and a `Dropped` row have `—` for the last check, and the report table's evidence cell links the testing plan on every row.
 - The table distinguishes a failed check from a check with no result: a `Fails` row is not grouped with `Not verified`, and a `Not verified` row is never presented as passing.
 - The section is the report's index of the plan, not a second copy: it carries no output, screenshot, or raw evidence in place of the plan's link.
-- The section's grouping and its rows are consistent with the report's summary, which names the quality findings without claiming a result the plan does not record.
+- The section's grouping and its rows are consistent with the testing plan, and they claim no result the plan does not record.
 
 **What does not count:**
 
@@ -578,7 +579,7 @@ Recommended items and the What Good Looks Like points are quality notes for the 
 - `reports/week-09/README.md`'s `## Threshold review` section in the snapshot.
 - `docs/threshold-of-success.md`'s `## TOS-nn` goals, their `**Status:**`, `**Measure:**`, `**Outcome:**`, `**Changed:**`, and `**Dropped:**` fields.
 - `docs/decisions.md` for the `DEC-nnn` a changed, dropped, achieved, or missed goal cites.
-- The UAT record and the quality plan results for the evidence a settled goal names.
+- The UAT record, the quality plan results, and any analytics, observability, or usability record a settled goal's evidence names.
 
 **met:**
 
@@ -591,7 +592,7 @@ Recommended items and the What Good Looks Like points are quality notes for the 
 - A goal whose bar or text changed carries a `**Changed:**` bullet citing the customer's `DEC-nnn`; no bar moves silently.
 - A goal settled in an earlier week is not in the table and needs no status sentence, and no goal is invented to fill the section.
 - A settled goal's `**Outcome:**` says what was found and links the evidence, and carries no re-argument of the goal.
-- The section names the evidence the team used, and does not claim a measure the UAT record or the testing plan does not support.
+- The section names the evidence the team used, and does not claim a measure its cited evidence does not support.
 
 **What does not count:**
 
@@ -603,7 +604,7 @@ Recommended items and the What Good Looks Like points are quality notes for the 
 - An `**Outcome:**` with no evidence, or one that does not link the evidence the review used.
 - A goal moved `Achieved`, `Missed`, `Dropped`, or changed without the customer's `DEC-nnn` where the rule requires it.
 - A goal whose deadline is still ahead marked `Missed`, or a settled goal left `Open` after its measure was settled.
-- A table that names a measure or a result the UAT record and the testing plan do not support.
+- A table that names a measure or a result its cited evidence does not support.
 
 **partial:**
 
@@ -1064,7 +1065,7 @@ Read the report's summary, its quality plan results, threshold review, handoff p
    It reads the PDF's links from its annotations as well as its text, so a permalink shown only as a hyperlink is still found; a bare 40-character SHA is resolved with `gh search commits` and adopted only when one repository matches.
    The primary index is `reports/week-09/README.md`; a permalink to another week's report records `permalink_week_mismatch`, and the fetcher prints a `warn:` line, repeats it in `work/<team_dir>/summary.md`, skips the commit check and the snapshot fetch, and exits 1 with a rerun command.
    Do not grade the wrong-week target; the wrong week is the S14 shortfall, and the operator supplies the right permalink with `uv run python scripts/fetch_team_snapshot.py A9 "<team_dir>" --permalink <url>`, recorded as `permalink_source=operator`, so the snapshot fetched from that permalink governs every file check.
-   When the PDF carries no usable permalink, the fetcher stops and names the command; ask the operator for the permalink rather than guessing one, and do not invent a snapshot.
+   When the PDF carries neither a usable permalink nor a bare SHA that resolves to exactly one repository, the fetcher stops and names the command; ask the operator for the permalink rather than guessing one, and do not invent a snapshot.
 3. Read the snapshot commit time and the on-`main` result from `pdf-info.json` (`snapshot_time`, `on_main`, `on_main_status`), or re-check them with `REPO=<org>/<repo>` and `SHA=<full SHA>`:
 
    ```sh
@@ -1074,19 +1075,28 @@ Read the report's summary, its quality plan results, threshold review, handoff p
 
    A status of `identical` or `ahead` puts the commit on `main`; `behind` or `diverged` does not, which is an S14 shortfall.
    Call the first value `SNAPSHOT_TIME`, and record the snapshot commit time against the deadline in `**Evidence:**`; it never changes a status.
-4. Collect the live evidence once and keep it beside, not inside, the fetched snapshot.
-   Preferred: `uv run python scripts/collect_github_evidence.py A9 "<team_dir>" --issue-fields [--issues <n> ...] [--paths <path> ...] [--timelines [<n> ...]]`, which reads `itpd-assignments-feedback/A9/work/<team_dir>/pdf-info.json` and writes `labels.json`, `issues.json`, `prs.json`, `runs_main.json`, `runs_sha.json`, `commits.json`, `milestones.json`, `releases.json`, `tags.json`, `issue-fields.json`, plus `issues/<n>.comments.json`, `issues/<n>.timeline.json`, `issues/<n>.edits.json`, `paths/<path>.json`, and a bounded `summary.md` there, printing counts and paths only.
-   A bare `--timelines` collects every issue's timeline at one paginated request per issue; name the issues when only a few need it, and let `--issues` cover the rest.
+4. Collect the live evidence into the work directory and keep it beside, not inside, the fetched snapshot.
+   Preferred, one mode per run:
+
+   ```console
+   uv run python scripts/collect_github_evidence.py A9 "<team_dir>"
+   uv run python scripts/collect_github_evidence.py A9 "<team_dir>" --issue-fields
+   ```
+
+   Both read `itpd-assignments-feedback/A9/work/<team_dir>/pdf-info.json`.
+   The first writes `labels.json`, `issues.json`, `prs.json`, `runs_main.json`, `runs_sha.json`, `commits.json`, `milestones.json`, `releases.json`, `tags.json`, and a bounded `summary.md` there, printing counts and paths only.
+   The second writes `issue-fields.json` alone, one row per issue with its type, milestone, assignees, and field values, and rebuilds `evidence.sqlite`; run it after the first, because it writes none of the first run's dumps.
+   The drill-down dumps are their own runs too: `--issues <n> ...` adds `issues/<n>.comments.json`, `issues/<n>.timeline.json`, and `issues/<n>.edits.json`; `--paths <path> ...` adds `paths/<path>.json`; `--timelines [<n> ...]` adds `issues/<n>.timeline.json` at one paginated request per issue, and a bare `--timelines` collects every issue's timeline, so name the issues when only a few need it.
    Read `summary.md` first: it carries the issue counts, the pull-request numbers, the failing runs, the tags, and each milestone's due date with its open and closed issue counts, in at most 60 lines.
    Open a dump only through a bounded projection that prints at most about 40 lines (`head -n 40`, a `jq` projection, or an `rg` match); never `cat` a full dump, because `commits.json` reached 1.35 MB and `prs.json` 284 KB in an earlier batch.
    `--summary` rebuilds the digest from the saved dumps without calling `gh`.
-   The issue fields are their own mode, written by `--issue-fields`; it is not combined with `--summary`, `--issues`, or `--paths`.
+   `--issue-fields` is its own mode: it is not combined with `--summary`, `--issues`, `--paths`, or `--timelines`.
    The raw fallback commands are:
 
    ```sh
    gh label list --repo "$REPO" --limit 200 --json name,description
    gh issue list --repo "$REPO" --state all --limit 1000 \
-     --json number,title,labels,state,stateReason,createdAt,closedAt,body,url,author,type,closedByPullRequestsReferences
+     --json number,title,labels,state,stateReason,createdAt,closedAt,body,url,author,issueType,closedByPullRequestsReferences
    gh pr list --repo "$REPO" --state all --limit 500 \
      --json number,title,author,headRefName,baseRefName,state,createdAt,mergedAt,closedAt,body,closingIssuesReferences,reviews,files,url
    gh run list --repo "$REPO" --branch main --limit 100 \
@@ -1161,6 +1171,7 @@ Read the report's summary, its quality plan results, threshold review, handoff p
    jq -r '.[] | [.number, (.type // "-"), (.milestone // "-"),
                    ((.field_values // []) | map(select(.name == "MoSCoW") | .value) | join(",")),
                    ((.field_values // []) | map(select(.name == "Story Points") | .value) | join(",")),
+                   ((.field_values // []) | map(select(.name == "Priority") | .value) | join(",")),
                    ((.field_values // []) | map(select(.name == "Responsible") | .value) | join(",")),
                    ((.field_values // []) | map(select(.name == "Accountable") | .value) | join(",")),
                    ((.assignees // []) | join(","))]
@@ -1168,7 +1179,7 @@ Read the report's summary, its quality plan results, threshold review, handoff p
    jq -r '.[] | select(.number == <n>) | .body' "{TEAM_WORK}/issues.json" | head -n 40
    ```
 
-   - The first projection answers the type, the milestone, the four field values, and the assignees for the issues in the page it prints; narrow it with `select(...)` when the list is long.
+   - The first projection answers the type, the milestone, the five field values including `Priority`, and the assignees for the issues in the page it prints; narrow it with `select(...)` when the list is long.
    - The body projection answers the criteria and the `### Requirements`; read it for each scheduled task and each refined story, and use `issues/<n>.edits.json` when the body changed at the cutoff.
    - The stories and tasks opened on or after `2026-11-20T00:00:00+03:00` are the week's; the open stories and tasks in no milestone are the product backlog, and the ones the team places in `SPRINT-09` are the ones refinement and planning must have made ready.
    - Every `FR-nnn` and `ADR-nnn` a task's `### Requirements` names must resolve in the snapshot, and a task that serves none says `None: repository upkeep`.
@@ -1208,7 +1219,7 @@ Read the report's summary, its quality plan results, threshold review, handoff p
 12. Check the threshold review against the threshold file:
 
     ```sh
-    rg -n "^## TOS-|^\*\*Status:\*\*|^\*\*Measure:\*\*|^\*\*Outcome:\*\*|^\*\*Changed:\*\*|^\*\*Dropped:\*\*" "{TEAM_WORK}/snapshot/docs/threshold-of-success.md" | head -n 80
+    rg -n "^## TOS-|^(?:- )?\*\*(?:Status|Measure|Outcome|Changed|Dropped):\*\*" "{TEAM_WORK}/snapshot/docs/threshold-of-success.md" | head -n 80
     ```
 
     - The projection answers each goal's status, measure, outcome, changes, and drop; read the goal in full when its verdict matters.
@@ -1260,7 +1271,7 @@ Read the report's summary, its quality plan results, threshold review, handoff p
 - Never copy a real name, an email address, a dashboard or backend address, a credential, a recording link, or a participant identity from the PDF into feedback; refer to people by GitHub username, to the customer as `Customer`, to a participant by `P-nn`, and to an address or credential by the placeholder or by the kind of finding.
 - A recording, a private repository, a recordings folder, or an external view that fails its single access check is an evidence gap for that check only, and the surrounding evidence is still judged.
 - Week 1 to Week 8 artifacts are not re-graded on their own requirements: repository setup, branch protection, the link-check configuration, Dependabot, the research content, the vision, the assumptions, the issue forms and fields, the project's table view, the risk register's older risks, the threshold of success's earlier goals and statements, the plan's Week 3 to Week 8 parts, the Definition of Done, `CONTRIBUTING.md`, `docs/setup.md`, the documentation site, the functional requirements, the architecture document, the ADR records, the glossary's older terms, the team's `AGENTS.md`'s Week 4 requirements, `REL-03` to `REL-08`, the usability test's design, sessions, results, and instrumentation, the configuration plan and evaluation, and the Week 1 to Week 8 meeting artifacts, reports, and retrospectives.
-- Week 1 to Week 8 artifacts are checked only where Assignment 9 requires it: the plan's `### SPRINT-09` and `### SPRINT-10` (S1), the stories, task issues, and refinement (S2), the three UAT definitions (S3), the Week 8 meeting report's action points and open questions (S6), the UAT record and its Sprint 9 runs (S3, S7), the testing plan's rows and statuses (S8, S11), `docs/threshold-of-success.md` (S9), the `REL-08` tag as the state Sprint 9 starts from (S11), the Week 8 retrospective's `Carried: Yes` actions (S13), `CHANGELOG.md`'s `[Unreleased]` and released section (S11), the link check and the Markdown check, `actionlint`, and the product-code CI green on `main` (S14), and the `SPRINT-09` milestone and the issues in it (S2, S11, S12).
+- Week 1 to Week 8 artifacts are checked only where Assignment 9 requires it: the plan's `### SPRINT-09` and `### SPRINT-10` (S1), the stories, task issues, and refinement (S2), the three UAT definitions (S3), the Week 8 meeting report's action points and open questions (S6), the UAT record and its Sprint 9 runs (S3, S7), the testing plan's rows and statuses (S8, S11), `docs/threshold-of-success.md` (S9), the `REL-08` release block read only as the baseline S11 compares `**Checked QRs:**` against, never re-graded, the Week 8 retrospective's `Carried: Yes` actions (S13), `CHANGELOG.md`'s `[Unreleased]` and released section (S11), the link check and the Markdown check, `actionlint`, and the product-code CI green on `main` (S14), and the `SPRINT-09` milestone and the issues in it (S2, S11, S12).
 - When a Week 8 artifact Assignment 9 builds on is absent, such as a Week 8 meeting report with no action points or a Week 8 retrospective with no file, judge the Assignment 9 item against what exists, report the absence in the segment that owns the artifact it should contain, and do not report the Week 8 absence again.
 - A Week 8 report with no action point due by Week 9 or no open question makes `None` in the matching `## Previous` section correct, and it is never a shortfall.
 - The Week 8 deadline does not move Week 9: the A8 cutoff `2026-11-21T23:59:59+03:00` bounds the Week 8 submission only, and the Week 9 cutoff stays `2026-11-29T23:59:59+03:00` for every team.
