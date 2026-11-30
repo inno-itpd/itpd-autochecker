@@ -51,6 +51,10 @@ RECORDING_HOST_PATTERN = re.compile(
 )
 RECORDING_DOWNLOAD_PATTERN = re.compile(r"/(?:sdownload|download)(?:/|$|\?)", re.IGNORECASE)
 RECORDING_SHARE_PATTERN = re.compile(r"/(?:rec/share|rec/play|watch|view)(?:/|$|\?)", re.IGNORECASE)
+RECORDING_DASHBOARD_PATTERN = re.compile(
+    r"/(?:web/)?dashboards?(?:/|$|\?)|[?&]dashboard=|/grafana(?:/|$|\?)|/explore(?:/|$|\?)",
+    re.IGNORECASE,
+)
 BARE_SHA_SOURCE = "bare-sha"
 GH_SEARCH_SOURCE = "gh-search-commits"
 OPERATOR_SOURCE = "operator"
@@ -532,8 +536,8 @@ def resolve_bare_sha_repo(sha: str, runner: Callable[[list[str]], CommandResult]
 def _recording_score(url: str, text: str) -> int:
     """Score a URL as a recording link.
 
-    A known recording host is strong evidence; a recording word near the URL is
-    the fallback for a self-hosted recording.  A download or transcript endpoint
+    A known recording host or a recording word near the URL is strong evidence;
+    a share or play endpoint corroborates it.  A download or transcript endpoint
     scores lower than a share or play link, so the recording itself wins.
     """
     position = text.find(url)
@@ -555,6 +559,8 @@ def find_recording_link(urls: list[str], text: str, permalink: PdfPermalink | No
     for url in urls:
         if url.startswith("mailto:") or GITHUB_REPO_PATTERN.match(url):
             continue
+        if RECORDING_DASHBOARD_PATTERN.search(url):
+            continue
         if permalink is not None and url == permalink.url:
             continue
         candidates.append(url)
@@ -562,7 +568,10 @@ def find_recording_link(urls: list[str], text: str, permalink: PdfPermalink | No
         return None
     scored = [(_recording_score(url, text), -index, url) for index, url in enumerate(candidates)]
     best_score, _, best_url = max(scored)
-    return best_url if best_score > 0 else None
+    # A generic share marker such as `/view` alone is not enough, because a
+    # dashboard URL carries one too; a known host or a recording word must
+    # corroborate it.
+    return best_url if best_score >= 2 else None
 
 
 def parse_member_table(text: str) -> tuple[list[PdfMember], list[str]]:

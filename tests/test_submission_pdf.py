@@ -137,6 +137,19 @@ def test_find_recording_link_accepts_a_context_labelled_unknown_host() -> None:
     assert find_recording_link([url], f"Validation recording: {url}", None) == url
 
 
+def test_find_recording_link_ignores_an_observability_dashboard() -> None:
+    dashboard = (
+        "https://observability.example.org/web/dashboards/view?org_identifier=example"
+        "&dashboard=7525553780251688960&folder=7525553736823865344"
+    )
+    assert find_recording_link([dashboard], f"Staging observability dashboard\n{dashboard}", None) is None
+
+
+def test_find_recording_link_needs_more_than_a_generic_view_path() -> None:
+    url = "https://example.com/report/view"
+    assert find_recording_link([url], f"Weekly report: {url}", None) is None
+
+
 def test_parse_member_table_username_first_and_name_first() -> None:
     username_first = (
         "GitHub username Real name University email\n"
