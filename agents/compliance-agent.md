@@ -306,7 +306,7 @@ The collector writes `issues/<n>.timeline.json` and rebuilds `evidence.sqlite`, 
 
     It reads `pdf-info.json` and writes the paginated dumps into the team work directory: `labels.json`, `issues.json`, `prs.json`, `runs_main.json`, `runs_sha.json`, `commits.json`, `milestones.json`, `releases.json`, and `tags.json`, and, for each `--issues <n>`, `issues/<n>.comments.json`, `issues/<n>.timeline.json`, and `issues/<n>.edits.json`, and, for each `--paths <path>`, `paths/<path>.json`, plus the bounded `summary.md` digest and the `evidence.sqlite` SQL projection.
     `--issue-fields` is its own mode: it writes `issue-fields.json` with every issue's `type`, `milestone`, `assignees`, and `field_values` from one paginated REST list call, skips pull requests, does not rewrite the other dumps, and refreshes `evidence.sqlite`.
-    It cannot be combined with `--summary`, `--issues`, or `--paths`.
+    It cannot be combined with `--summary`, `--issues`, `--paths`, or `--timelines`.
     Read `summary.md` first, then use the SQL in `## Evidence database` for the issue, milestone, assignee, closing-reference, and review questions, and open another dump only through the bounded projections in `## Context budget`.
     Regenerate the digest and the database from the saved dumps without calling `gh`:
 
