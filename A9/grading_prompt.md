@@ -173,7 +173,7 @@ Recommended items and the What Good Looks Like points are quality notes for the 
 - Velocity is computed by hand from the `Story Points` values, because a single-select field holds one option and cannot be added up.
 - The planned velocity is the product stories selected at planning; when a story moves out during the sprint, the move is judged from the issues in S2 and the actual velocity in S12.
 - The GitHub milestone's due date is the week's hard deadline; the milestone's close and the issues in it are S12's.
-- `SPRINT-09` is due `2026-11-29`; a plan or milestone that still carries `2026-11-28` from Week 8's published schedule is a caveat in `**Evidence:**`, never a shortfall, because Assignment 8 told teams that date. The A9 deadline remains `2026-11-29`.
+- `SPRINT-09` is due `2026-11-29`; a plan or milestone that still carries `2026-11-28` from Week 8's published schedule is a caveat in `**Evidence:**`, never a shortfall, because Assignment 8 told teams that date. Treat the plan's and the milestone's due-date criteria as met for `2026-11-28`, and keep the A9 deadline at `2026-11-29`.
 - `SPRINT-09` is the review week's sprint and may carry only tasks, so a planned velocity of `0` is correct and is never a shortfall.
 - `SPRINT-10`'s `**Sprint Backlog:**` appears only once the sprint has issues, and that is Week 10's planning; its absence while the milestone is empty is correct.
 - The empty `#### REL-10` is the heading alone with nothing under it, per the release rule for an unpublished release.
