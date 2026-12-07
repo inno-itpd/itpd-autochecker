@@ -215,6 +215,54 @@ def test_a10_prompt_carries_the_config_issue_cutoff() -> None:
     assert ASSIGNMENT_CONFIG["A10"]["week_window_start"] in text
 
 
+def test_a10_prompt_is_not_a_draft() -> None:
+    text = (ROOT / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
+    assert "TODO" not in text
+    assert "Draft scaffold" not in text
+
+
+def test_a10_final_report_sections_are_in_order() -> None:
+    text = (ROOT / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
+    section = _segment(text, "S16")
+    order = [
+        "`## Summary`",
+        "`## Handoff results`",
+        "`## Threshold of success results`",
+        "`## Coverage`",
+        "`## Contribution`",
+        "`## Deviations`",
+        "`## Privacy`",
+    ]
+    positions = [section.index(item) for item in order]
+    assert positions == sorted(positions)
+    assert "reports/week-10/README.md" in section
+    assert "For customer" in section
+
+
+def test_a10_deletion_and_shutdown_belong_to_s13() -> None:
+    text = (ROOT / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
+    section = _segment(text, "S13")
+    for needle in (
+        "private usability-data repository",
+        "university VM is shut down",
+        "link-check exclusions",
+        "dated deletion confirmation",
+    ):
+        assert needle in section
+
+
+def test_a10_sprint_close_carries_the_final_disposition() -> None:
+    text = (ROOT / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
+    section = _segment(text, "S11")
+    for needle in (
+        "there is no later sprint",
+        "unscheduled product backlog",
+        "`SPRINT-09` and `SPRINT-10` milestones are closed",
+        "keeps its `Priority`",
+    ):
+        assert needle in section
+
+
 def test_a9_prompt_asks_the_three_permission_questions() -> None:
     text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
     assert "five permission questions" not in text
