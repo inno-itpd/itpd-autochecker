@@ -18,9 +18,9 @@ uv run pytest
 
 ## Layout
 
-- `A<N>/grading_prompt.md`: segments and status guide for assignment N.
-- `A<N>/itpd`: the course repository pinned at the commit assignment N is reviewed against.
-- `A<N>/extract_feedback.py`: turns feedback reports into `dev.md` and `feedback_release.csv`.
+- `assignments/A<N>/grading_prompt.md`: segments and status guide for assignment N.
+- `assignments/A<N>/itpd`: the course repository pinned at the commit assignment N is reviewed against.
+- `assignments/A<N>/extract_feedback.py`: turns feedback reports into `dev.md` and `feedback_release.csv`.
 - `agents/compliance-agent.md`: the one-team compliance prompt, used through `.claude/agents/` and `.opencode/agents/`.
 - `agents/semantic-agent.md`: the one-team semantic feedback prompt, run after the compliance report is final.
 - `agents/README.md`: the two-role pipeline and handoff contract.

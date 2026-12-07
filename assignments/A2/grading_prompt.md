@@ -9,27 +9,27 @@ This file states only what is specific to Assignment 2 and does not repeat those
 ## Authoritative sources
 
 All paths are in the course-materials submodule, pinned at itpd commit `a949e8d7ff7f677ed3b97fa1b9bd9291b4a05bc1`.
-If the checked-out submodule differs from that commit, read each file with `git -C A2/itpd show a949e8d7ff7f677ed3b97fa1b9bd9291b4a05bc1:<path>`.
+If the checked-out submodule differs from that commit, read each file with `git -C assignments/A2/itpd show a949e8d7ff7f677ed3b97fa1b9bd9291b4a05bc1:<path>`.
 
-- `A2/itpd/assignments/assignment-2.md` — the student-facing brief: Parts 1–11, What Good Looks Like, the repository report contents, the Moodle PDF contents, the submission procedure, and the checklist.
-- `A2/itpd/requirements/general-requirements.md` — formatting-only changes, identifier rules (bare-identifier headings, bulleted fields, `**Status:**` first, dropped items), and traceability into later weeks.
-- `A2/itpd/requirements/repository-requirements.md` — issue tracking, branch naming, the pull request template, link checking, action pinning, permalinks and snapshots, the Markdown check, and the course materials as an agent skill.
-- `A2/itpd/requirements/user-stories-requirements.md` — story issues, the story issue form and its labels, the story, acceptance criteria, and MoSCoW priorities.
-- `A2/itpd/requirements/task-issues-requirements.md` — task issues, the task issue form, task acceptance criteria, and closing a task.
-- `A2/itpd/requirements/local-task-tracking-requirements.md` — an in-repository tracker, `TODO.md`, and the Done-task workflow, all Recommended only.
-- `A2/itpd/requirements/decisions-requirements.md` — the decision entry, its fields, what cites it, and reversing it.
-- `A2/itpd/requirements/assumptions-requirements.md` — the assumption entry, what rests on it, and checking and settling it.
-- `A2/itpd/requirements/research-requirements.md` — the Week 2 field orders of `ALT-nn`, `GAP-nn`, and `VP-nn` sections, their statuses, and the research honesty rules.
-- `A2/itpd/requirements/product-vision-requirements.md` — the goal, stakeholders, `CON-nn` constraints, `BND-nn` boundary items, and the system context diagram.
-- `A2/itpd/requirements/minimum-usable-product-requirements.md` — where the candidate lives, what it contains, and the customer's verdict on it.
-- `A2/itpd/requirements/prototypes-requirements.md` — the prototype record, keeping prototype code off `main`, and the four places a customer-driven change is recorded.
-- `A2/itpd/requirements/customer-meetings-requirements.md` — every meeting, permission questions, the meeting script, report, and transcript, and the Week 2 report example.
-- `A2/itpd/requirements/weekly-report-requirements.md` — the weekly public report, the AI usage report, declaring deviations, and the Moodle PDF.
-- `A2/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only, and screenshot sanitization.
-- `A2/itpd/course/rules.md` — the course contract, the AI policy, the generic deadline pair, and the submission channel.
-- `A2/itpd/course/syllabus.md` — the Week 2 deliverables and minima, and the Week 2 hard-deadline exception.
-- `A2/itpd/guides/user-stories-and-prototyping.md` and `A2/itpd/guides/validating-with-the-customer.md` — the method, used to judge quality and never as extra requirements.
-- `A2/itpd/AGENTS.md` — course terminology and the `docs/` destination map for Week 2.
+- `assignments/A2/itpd/assignments/assignment-2.md` — the student-facing brief: Parts 1–11, What Good Looks Like, the repository report contents, the Moodle PDF contents, the submission procedure, and the checklist.
+- `assignments/A2/itpd/requirements/general-requirements.md` — formatting-only changes, identifier rules (bare-identifier headings, bulleted fields, `**Status:**` first, dropped items), and traceability into later weeks.
+- `assignments/A2/itpd/requirements/repository-requirements.md` — issue tracking, branch naming, the pull request template, link checking, action pinning, permalinks and snapshots, the Markdown check, and the course materials as an agent skill.
+- `assignments/A2/itpd/requirements/user-stories-requirements.md` — story issues, the story issue form and its labels, the story, acceptance criteria, and MoSCoW priorities.
+- `assignments/A2/itpd/requirements/task-issues-requirements.md` — task issues, the task issue form, task acceptance criteria, and closing a task.
+- `assignments/A2/itpd/requirements/local-task-tracking-requirements.md` — an in-repository tracker, `TODO.md`, and the Done-task workflow, all Recommended only.
+- `assignments/A2/itpd/requirements/decisions-requirements.md` — the decision entry, its fields, what cites it, and reversing it.
+- `assignments/A2/itpd/requirements/assumptions-requirements.md` — the assumption entry, what rests on it, and checking and settling it.
+- `assignments/A2/itpd/requirements/research-requirements.md` — the Week 2 field orders of `ALT-nn`, `GAP-nn`, and `VP-nn` sections, their statuses, and the research honesty rules.
+- `assignments/A2/itpd/requirements/product-vision-requirements.md` — the goal, stakeholders, `CON-nn` constraints, `BND-nn` boundary items, and the system context diagram.
+- `assignments/A2/itpd/requirements/minimum-usable-product-requirements.md` — where the candidate lives, what it contains, and the customer's verdict on it.
+- `assignments/A2/itpd/requirements/prototypes-requirements.md` — the prototype record, keeping prototype code off `main`, and the four places a customer-driven change is recorded.
+- `assignments/A2/itpd/requirements/customer-meetings-requirements.md` — every meeting, permission questions, the meeting script, report, and transcript, and the Week 2 report example.
+- `assignments/A2/itpd/requirements/weekly-report-requirements.md` — the weekly public report, the AI usage report, declaring deviations, and the Moodle PDF.
+- `assignments/A2/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only, and screenshot sanitization.
+- `assignments/A2/itpd/course/rules.md` — the course contract, the AI policy, the generic deadline pair, and the submission channel.
+- `assignments/A2/itpd/course/syllabus.md` — the Week 2 deliverables and minima, and the Week 2 hard-deadline exception.
+- `assignments/A2/itpd/guides/user-stories-and-prototyping.md` and `assignments/A2/itpd/guides/validating-with-the-customer.md` — the method, used to judge quality and never as extra requirements.
+- `assignments/A2/itpd/AGENTS.md` — course terminology and the `docs/` destination map for Week 2.
 
 Apply only rules marked `**Since: W1**` or `**Since: W2**`.
 These `**Since: W3**` rules do not apply: root `README.md` setup instructions, Showing Working Software, Contributing, Changelog, Releases And Versioning, continuous integration rules 6–8 for product code, and the `CONTRIBUTING.md` statement about `TODO.md`.
@@ -38,7 +38,7 @@ These `**Since: W3**` rules do not apply: root `README.md` setup instructions, S
 
 - Report title: `# Assignment 2 Compliance Feedback`
 - Week: `W2`
-- Course materials: `A2/itpd` at `a949e8d7ff7f677ed3b97fa1b9bd9291b4a05bc1`
+- Course materials: `assignments/A2/itpd` at `a949e8d7ff7f677ed3b97fa1b9bd9291b4a05bc1`
 - Primary index artifact: `reports/week-02/README.md` at the snapshot, as named in Assignment Report In The Repository and in Moodle item 3 of `assignment-2.md`.
 - Soft deadline: Thursday 8 October 2026, 23:59.
 - Hard deadline: Saturday 10 October 2026, 23:59, the Week 2 exception that `course/syllabus.md` states.

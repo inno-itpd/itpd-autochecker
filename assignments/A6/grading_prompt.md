@@ -9,43 +9,43 @@ This file states only what is specific to Assignment 6 and does not repeat those
 ## Authoritative sources
 
 All paths are in the course-materials submodule, pinned at itpd commit `312fb2f62fd3f8260efe47b8bec82bc8ba24248d`.
-If the checked-out submodule differs from that commit, read each file with `git -C A6/itpd show 312fb2f62fd3f8260efe47b8bec82bc8ba24248d:<path>`.
+If the checked-out submodule differs from that commit, read each file with `git -C assignments/A6/itpd show 312fb2f62fd3f8260efe47b8bec82bc8ba24248d:<path>`.
 
-- `A6/itpd/assignments/assignment-6.md` — the student-facing brief: Parts 1–16, What Good Looks Like, the repository report contents, the Moodle report contents, the submission procedure, and the checklist.
-- `A6/itpd/requirements/general-requirements.md` — artifact terms, the `reports/week-NN/` vs `docs/` split, the identifier rules including the `SLI-nn` family, how an analytics metric is cited, and how a later week cites an earlier action point.
-- `A6/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` with `## Milestones`, `## Sprints`, `## Releases`, and `## Quality Requirement Testing Plan`; the `**Due:**`, `**Sprints:**`, `**Advances:**`, `**Planned Velocity:**`, and `**Actual Velocity:**` fields; the `REL-nn` block with `**Released:**` and `**Checked QRs:**`; and the threshold review of each open goal.
-- `A6/itpd/requirements/sprint-ceremonies-requirements.md` — sprint planning, product backlog refinement, estimation, the Sprint Review, and the retrospective with its four sections, row counts, and columns.
-- `A6/itpd/requirements/issue-tracking-requirements.md` — scheduling as the sprint's GitHub milestone, the `Responsible` and `Accountable` fields, the matching assignees, and the public GitHub project.
-- `A6/itpd/requirements/user-stories-requirements.md` — the story issue's `User Story` type, its `MoSCoW` value, its `VP-nn` and `### Specified by` links, and its checkbox `AC-nn` criteria.
-- `A6/itpd/requirements/task-issues-requirements.md` — the `Task` issue type, its `### Requirements`, and the pull request that closes it.
-- `A6/itpd/requirements/quality-requirements-requirements.md` — the `QR-nn` file, the six-part scenario, the `## QRT-nn` section and its fields, the four levels and the environment each runs in, the Week 6 rules that make a runtime test name an `Active` `SLI-nn`, the index, and the matrix.
-- `A6/itpd/requirements/functional-requirements-requirements.md` — the `FR-nnn` file that owns a capability's behavior, which a story's `### Specified by` and a feature entry link.
-- `A6/itpd/requirements/architecture-requirements.md` — `docs/architecture/README.md`, the container view, the Week 6 rule that a self-hosted telemetry backend is an external system rather than a container, and the ADR index.
-- `A6/itpd/requirements/adr-requirements.md` — the `ADR-nnn` record a story and a feature entry link, its `**Addresses:**` list, and its body sections.
-- `A6/itpd/requirements/product-vision-requirements.md` — the vision's boundary and system context, which the Week 6 backends do not join.
-- `A6/itpd/requirements/customer-meetings-requirements.md` — the weekly meeting as the Sprint Review, the Week 6 rule that it shows the four dashboards and the observability test's result, the script, the report's `## Previous action points` and `## Previous open questions`, and the transcript.
-- `A6/itpd/requirements/decisions-requirements.md` — the `DEC-nnn` entry, its `**Source:**`, and what cites it.
-- `A6/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, the release title, and the upgrade note that ends with the `Full changelog` line.
-- `A6/itpd/requirements/weekly-report-requirements.md` — the weekly public report, its summary and `## Threshold review` section, the coverage table, the AI usage report, declaring deviations, and the Moodle PDF.
-- `A6/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only including the four dashboards and the two backends, screenshot sanitization, and telemetry and personal data.
-- `A6/itpd/requirements/glossary-requirements.md` — `docs/glossary.md` and the terms a feature entry links at first use.
-- `A6/itpd/requirements/agent-instructions-requirements.md` — the team's root `AGENTS.md`, read as an AI trace.
-- `A6/itpd/requirements/pull-requests-requirements.md` — every change through a pull request, one change per pull request, review and approval, and closing a task issue.
-- `A6/itpd/requirements/repository-requirements.md` — the link check, the Markdown check, `actionlint`, the five product-code checks, the four environments, the two telemetry pipelines, and the manual deployment on the university VM.
-- `A6/itpd/requirements/definition-of-done-requirements.md` — `docs/definition-of-done.md` and its `## Pull Request` list.
-- `A6/itpd/requirements/minimum-usable-product-requirements.md` — the core task the deployed telemetry work exercises.
-- `A6/itpd/requirements/features-requirements.md` — `docs/features.md`, its flat capability entries, the `**Stories:**`, `**Behavior:**`, and `**Decisions:**` links, and the Week 6 rule that an internal capability is a feature.
-- `A6/itpd/requirements/analytics-requirements.md` — `docs/analytics.md`: the focus metric, the metric tree, the metric sections, the event table, the analytics pipeline and its environment scopes, the dashboards, and the collected data.
-- `A6/itpd/requirements/observability-requirements.md` — `docs/observability.md`: the signals, the `SLI-nn` sections and their fields, the observability pipeline and its environment scopes, the dashboards, and the collected data.
-- `A6/itpd/guides/analytics-and-observability.md` — the method for the metric tree, the events, the two telemetry pipelines, the four dashboards, the `SLI`s, and the threshold review.
-- `A6/itpd/guides/quality-requirement-tests.md` — the method for turning a response measure into a test, choosing its level, reading an `SLI`, and recording its row.
-- `A6/itpd/guides/deployment-and-environments.md` — the method for the environment map, the VM, the configuration, the staging and production deploys, the verification, and the rollback.
-- `A6/itpd/guides/quality-and-architecture.md` — the method for the quality requirements, the container view, and the feature page.
-- `A6/itpd/guides/planning-and-tracking.md` — the method for the milestones, the sprints, the release order, the release body, the retrospective, and the threshold review.
-- `A6/itpd/guides/validating-with-the-customer.md` — the method for the meeting's target, questions, agenda, roles, and tracing what changed.
-- `A6/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the deadline policy including the Week 6 Sunday.
-- `A6/itpd/course/syllabus.md` — the Week 6 objectives and deliverables, the Sunday 8 November deadline, and the Week 7 deadline.
-- `A6/itpd/AGENTS.md` — course terminology and the `docs/` destination map, which puts `docs/analytics.md` and `docs/observability.md` in Week 6.
+- `assignments/A6/itpd/assignments/assignment-6.md` — the student-facing brief: Parts 1–16, What Good Looks Like, the repository report contents, the Moodle report contents, the submission procedure, and the checklist.
+- `assignments/A6/itpd/requirements/general-requirements.md` — artifact terms, the `reports/week-NN/` vs `docs/` split, the identifier rules including the `SLI-nn` family, how an analytics metric is cited, and how a later week cites an earlier action point.
+- `assignments/A6/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` with `## Milestones`, `## Sprints`, `## Releases`, and `## Quality Requirement Testing Plan`; the `**Due:**`, `**Sprints:**`, `**Advances:**`, `**Planned Velocity:**`, and `**Actual Velocity:**` fields; the `REL-nn` block with `**Released:**` and `**Checked QRs:**`; and the threshold review of each open goal.
+- `assignments/A6/itpd/requirements/sprint-ceremonies-requirements.md` — sprint planning, product backlog refinement, estimation, the Sprint Review, and the retrospective with its four sections, row counts, and columns.
+- `assignments/A6/itpd/requirements/issue-tracking-requirements.md` — scheduling as the sprint's GitHub milestone, the `Responsible` and `Accountable` fields, the matching assignees, and the public GitHub project.
+- `assignments/A6/itpd/requirements/user-stories-requirements.md` — the story issue's `User Story` type, its `MoSCoW` value, its `VP-nn` and `### Specified by` links, and its checkbox `AC-nn` criteria.
+- `assignments/A6/itpd/requirements/task-issues-requirements.md` — the `Task` issue type, its `### Requirements`, and the pull request that closes it.
+- `assignments/A6/itpd/requirements/quality-requirements-requirements.md` — the `QR-nn` file, the six-part scenario, the `## QRT-nn` section and its fields, the four levels and the environment each runs in, the Week 6 rules that make a runtime test name an `Active` `SLI-nn`, the index, and the matrix.
+- `assignments/A6/itpd/requirements/functional-requirements-requirements.md` — the `FR-nnn` file that owns a capability's behavior, which a story's `### Specified by` and a feature entry link.
+- `assignments/A6/itpd/requirements/architecture-requirements.md` — `docs/architecture/README.md`, the container view, the Week 6 rule that a self-hosted telemetry backend is an external system rather than a container, and the ADR index.
+- `assignments/A6/itpd/requirements/adr-requirements.md` — the `ADR-nnn` record a story and a feature entry link, its `**Addresses:**` list, and its body sections.
+- `assignments/A6/itpd/requirements/product-vision-requirements.md` — the vision's boundary and system context, which the Week 6 backends do not join.
+- `assignments/A6/itpd/requirements/customer-meetings-requirements.md` — the weekly meeting as the Sprint Review, the Week 6 rule that it shows the four dashboards and the observability test's result, the script, the report's `## Previous action points` and `## Previous open questions`, and the transcript.
+- `assignments/A6/itpd/requirements/decisions-requirements.md` — the `DEC-nnn` entry, its `**Source:**`, and what cites it.
+- `assignments/A6/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, the release title, and the upgrade note that ends with the `Full changelog` line.
+- `assignments/A6/itpd/requirements/weekly-report-requirements.md` — the weekly public report, its summary and `## Threshold review` section, the coverage table, the AI usage report, declaring deviations, and the Moodle PDF.
+- `assignments/A6/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only including the four dashboards and the two backends, screenshot sanitization, and telemetry and personal data.
+- `assignments/A6/itpd/requirements/glossary-requirements.md` — `docs/glossary.md` and the terms a feature entry links at first use.
+- `assignments/A6/itpd/requirements/agent-instructions-requirements.md` — the team's root `AGENTS.md`, read as an AI trace.
+- `assignments/A6/itpd/requirements/pull-requests-requirements.md` — every change through a pull request, one change per pull request, review and approval, and closing a task issue.
+- `assignments/A6/itpd/requirements/repository-requirements.md` — the link check, the Markdown check, `actionlint`, the five product-code checks, the four environments, the two telemetry pipelines, and the manual deployment on the university VM.
+- `assignments/A6/itpd/requirements/definition-of-done-requirements.md` — `docs/definition-of-done.md` and its `## Pull Request` list.
+- `assignments/A6/itpd/requirements/minimum-usable-product-requirements.md` — the core task the deployed telemetry work exercises.
+- `assignments/A6/itpd/requirements/features-requirements.md` — `docs/features.md`, its flat capability entries, the `**Stories:**`, `**Behavior:**`, and `**Decisions:**` links, and the Week 6 rule that an internal capability is a feature.
+- `assignments/A6/itpd/requirements/analytics-requirements.md` — `docs/analytics.md`: the focus metric, the metric tree, the metric sections, the event table, the analytics pipeline and its environment scopes, the dashboards, and the collected data.
+- `assignments/A6/itpd/requirements/observability-requirements.md` — `docs/observability.md`: the signals, the `SLI-nn` sections and their fields, the observability pipeline and its environment scopes, the dashboards, and the collected data.
+- `assignments/A6/itpd/guides/analytics-and-observability.md` — the method for the metric tree, the events, the two telemetry pipelines, the four dashboards, the `SLI`s, and the threshold review.
+- `assignments/A6/itpd/guides/quality-requirement-tests.md` — the method for turning a response measure into a test, choosing its level, reading an `SLI`, and recording its row.
+- `assignments/A6/itpd/guides/deployment-and-environments.md` — the method for the environment map, the VM, the configuration, the staging and production deploys, the verification, and the rollback.
+- `assignments/A6/itpd/guides/quality-and-architecture.md` — the method for the quality requirements, the container view, and the feature page.
+- `assignments/A6/itpd/guides/planning-and-tracking.md` — the method for the milestones, the sprints, the release order, the release body, the retrospective, and the threshold review.
+- `assignments/A6/itpd/guides/validating-with-the-customer.md` — the method for the meeting's target, questions, agenda, roles, and tracing what changed.
+- `assignments/A6/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the deadline policy including the Week 6 Sunday.
+- `assignments/A6/itpd/course/syllabus.md` — the Week 6 objectives and deliverables, the Sunday 8 November deadline, and the Week 7 deadline.
+- `assignments/A6/itpd/AGENTS.md` — course terminology and the `docs/` destination map, which puts `docs/analytics.md` and `docs/observability.md` in Week 6.
 
 Apply every rule marked `**Since: W1**`, `**Since: W2**`, `**Since: W3**`, `**Since: W4**`, `**Since: W5**`, or `**Since: W6**`.
 No rule in the pinned materials carries a `**Since: W7**` or later marker, so nothing is excluded by a later marker; the Week 7 usability testing, the Week 8 configuration management, and the Week 7 pitch deck are not Assignment 6 deliverables, and their absence is never a shortfall.
@@ -54,7 +54,7 @@ No rule in the pinned materials carries a `**Since: W7**` or later marker, so no
 
 - Report title: `# Assignment 6 Compliance Feedback`
 - Week: `W6`
-- Course materials: `A6/itpd` at `312fb2f62fd3f8260efe47b8bec82bc8ba24248d`
+- Course materials: `assignments/A6/itpd` at `312fb2f62fd3f8260efe47b8bec82bc8ba24248d`
 - Primary index artifact: `reports/week-06/README.md` at the snapshot, as named in Assignment Report In The Repository and in Moodle item 3 of `assignment-6.md`.
 - Week window: from Friday 30 October 2026, 00:00 Innopolis time, `2026-10-30T00:00:00+03:00`.
   The syllabus gives the Week 6 class week as 30 October to 5 November 2026; the submission is due on the following Sunday, and the window runs from that Friday to `ISSUE_CUTOFF`.

@@ -9,33 +9,33 @@ This file states only what is specific to Assignment 4 and does not repeat those
 ## Authoritative sources
 
 All paths are in the course-materials submodule, pinned at itpd commit `35c9294415d31c81a8598042b8b7419ea4481a46`.
-If the checked-out submodule differs from that commit, read each file with `git -C A4/itpd show 35c9294415d31c81a8598042b8b7419ea4481a46:<path>`.
+If the checked-out submodule differs from that commit, read each file with `git -C assignments/A4/itpd show 35c9294415d31c81a8598042b8b7419ea4481a46:<path>`.
 
-- `A4/itpd/assignments/assignment-4.md` — the student-facing brief: Parts 1–13, What Good Looks Like, the repository report contents, the Moodle PDF contents, the submission procedure, and the checklist.
-- `A4/itpd/requirements/general-requirements.md` — artifact terms, the `reports/week-NN/` vs `docs/` split, the identifier rules including `FR-nnn`, `QR-nn`, and `ADR-nnn`, and traceability into later weeks.
-- `A4/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` with `## Milestones`, `## Sprints`, and `## Progress Monitoring`, the sprint's `**Due:**`, `**Sprint Backlog:**`, `**Planned Velocity:**`, and `**Actual Velocity:**` fields, the releases, and the threshold of success.
-- `A4/itpd/requirements/sprint-ceremonies-requirements.md` — sprint planning, product backlog refinement, estimation, the Sprint Review, and the retrospective.
-- `A4/itpd/requirements/issue-tracking-requirements.md` — the issue fields `MoSCoW`, `Story Points`, and `Priority`, scheduling, the assignees, and the public GitHub project's table view.
-- `A4/itpd/requirements/user-stories-requirements.md` — story issues, their `User Story` type and `MoSCoW` value, acceptance criteria as checkboxes, and `### Specified by`.
-- `A4/itpd/requirements/task-issues-requirements.md` — the `Task` issue type, the `### Requirements` section, acceptance criteria, and closing a task.
-- `A4/itpd/requirements/quality-requirements-requirements.md` — `docs/quality-requirements/` with `qr/`, the ISO/IEC 25010:2023 pair, the six-part quality attribute scenario, and the priority matrix.
-- `A4/itpd/requirements/functional-requirements-requirements.md` — `docs/functional-requirements/` with `fr/`, the requirement's fields, behavior, criteria, and the index.
-- `A4/itpd/requirements/architecture-requirements.md` — `docs/architecture/README.md`, the drivers, the container view, the responsibilities table, diagrams and legends, and the ADR index.
-- `A4/itpd/requirements/adr-requirements.md` — `docs/architecture/adr/`, the record's fields and body, and `**Addresses:**`.
-- `A4/itpd/requirements/product-vision-requirements.md` — where the vision lives and the architecture document it links.
-- `A4/itpd/requirements/customer-meetings-requirements.md` — the weekly meeting as the Sprint Review, showing working software, the permission questions, the script, report, and transcript.
-- `A4/itpd/requirements/decisions-requirements.md` — the `DEC-nnn` entry, its fields, what cites it, and reversing it.
-- `A4/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, and cutting a release.
-- `A4/itpd/requirements/weekly-report-requirements.md` — the weekly public report, the AI usage report, declaring deviations, and the Moodle PDF.
-- `A4/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only, and screenshot sanitization.
-- `A4/itpd/requirements/glossary-requirements.md` — `docs/glossary.md` and its terms.
-- `A4/itpd/requirements/agent-instructions-requirements.md` — the team's root `AGENTS.md` and what it states.
-- `A4/itpd/requirements/pull-requests-requirements.md` — every change through a pull request, branch naming, review and approval, and closing a task issue.
-- `A4/itpd/requirements/repository-requirements.md` — the documentation site, the link check and the Markdown check, and permalinks and snapshots.
-- `A4/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the Saturday-at-23:59 deadline policy.
-- `A4/itpd/course/syllabus.md` — the Week 4 deliverables and minima, and the original Saturday hard deadline with no soft deadline; the instructor's Week 4 extension is recorded in [Assignment parameters](#assignment-parameters).
-- `A4/itpd/guides/quality-and-architecture.md`, `A4/itpd/guides/planning-and-tracking.md`, and `A4/itpd/guides/validating-with-the-customer.md` — the method, used to judge quality and never as extra requirements.
-- `A4/itpd/AGENTS.md` — course terminology and the `docs/` destination map for Week 4.
+- `assignments/A4/itpd/assignments/assignment-4.md` — the student-facing brief: Parts 1–13, What Good Looks Like, the repository report contents, the Moodle PDF contents, the submission procedure, and the checklist.
+- `assignments/A4/itpd/requirements/general-requirements.md` — artifact terms, the `reports/week-NN/` vs `docs/` split, the identifier rules including `FR-nnn`, `QR-nn`, and `ADR-nnn`, and traceability into later weeks.
+- `assignments/A4/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` with `## Milestones`, `## Sprints`, and `## Progress Monitoring`, the sprint's `**Due:**`, `**Sprint Backlog:**`, `**Planned Velocity:**`, and `**Actual Velocity:**` fields, the releases, and the threshold of success.
+- `assignments/A4/itpd/requirements/sprint-ceremonies-requirements.md` — sprint planning, product backlog refinement, estimation, the Sprint Review, and the retrospective.
+- `assignments/A4/itpd/requirements/issue-tracking-requirements.md` — the issue fields `MoSCoW`, `Story Points`, and `Priority`, scheduling, the assignees, and the public GitHub project's table view.
+- `assignments/A4/itpd/requirements/user-stories-requirements.md` — story issues, their `User Story` type and `MoSCoW` value, acceptance criteria as checkboxes, and `### Specified by`.
+- `assignments/A4/itpd/requirements/task-issues-requirements.md` — the `Task` issue type, the `### Requirements` section, acceptance criteria, and closing a task.
+- `assignments/A4/itpd/requirements/quality-requirements-requirements.md` — `docs/quality-requirements/` with `qr/`, the ISO/IEC 25010:2023 pair, the six-part quality attribute scenario, and the priority matrix.
+- `assignments/A4/itpd/requirements/functional-requirements-requirements.md` — `docs/functional-requirements/` with `fr/`, the requirement's fields, behavior, criteria, and the index.
+- `assignments/A4/itpd/requirements/architecture-requirements.md` — `docs/architecture/README.md`, the drivers, the container view, the responsibilities table, diagrams and legends, and the ADR index.
+- `assignments/A4/itpd/requirements/adr-requirements.md` — `docs/architecture/adr/`, the record's fields and body, and `**Addresses:**`.
+- `assignments/A4/itpd/requirements/product-vision-requirements.md` — where the vision lives and the architecture document it links.
+- `assignments/A4/itpd/requirements/customer-meetings-requirements.md` — the weekly meeting as the Sprint Review, showing working software, the permission questions, the script, report, and transcript.
+- `assignments/A4/itpd/requirements/decisions-requirements.md` — the `DEC-nnn` entry, its fields, what cites it, and reversing it.
+- `assignments/A4/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, and cutting a release.
+- `assignments/A4/itpd/requirements/weekly-report-requirements.md` — the weekly public report, the AI usage report, declaring deviations, and the Moodle PDF.
+- `assignments/A4/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only, and screenshot sanitization.
+- `assignments/A4/itpd/requirements/glossary-requirements.md` — `docs/glossary.md` and its terms.
+- `assignments/A4/itpd/requirements/agent-instructions-requirements.md` — the team's root `AGENTS.md` and what it states.
+- `assignments/A4/itpd/requirements/pull-requests-requirements.md` — every change through a pull request, branch naming, review and approval, and closing a task issue.
+- `assignments/A4/itpd/requirements/repository-requirements.md` — the documentation site, the link check and the Markdown check, and permalinks and snapshots.
+- `assignments/A4/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the Saturday-at-23:59 deadline policy.
+- `assignments/A4/itpd/course/syllabus.md` — the Week 4 deliverables and minima, and the original Saturday hard deadline with no soft deadline; the instructor's Week 4 extension is recorded in [Assignment parameters](#assignment-parameters).
+- `assignments/A4/itpd/guides/quality-and-architecture.md`, `assignments/A4/itpd/guides/planning-and-tracking.md`, and `assignments/A4/itpd/guides/validating-with-the-customer.md` — the method, used to judge quality and never as extra requirements.
+- `assignments/A4/itpd/AGENTS.md` — course terminology and the `docs/` destination map for Week 4.
 
 The pinned materials give Week 4's deadline as the original Saturday 24 October 2026.
 The instructor extended Week 4 after the pin; the extension is recorded in [Assignment parameters](#assignment-parameters), supersedes those materials for Week 4 only, and leaves Weeks 5 to 9 on their Saturdays.
@@ -47,7 +47,7 @@ These `**Since: W5**` rules do not apply: product-code continuous integration, t
 
 - Report title: `# Assignment 4 Compliance Feedback`
 - Week: `W4`
-- Course materials: `A4/itpd` at `35c9294415d31c81a8598042b8b7419ea4481a46`
+- Course materials: `assignments/A4/itpd` at `35c9294415d31c81a8598042b8b7419ea4481a46`
 - Primary index artifact: `reports/week-04/README.md` at the snapshot, as named in Assignment Report In The Repository and in Moodle item 3 of `assignment-4.md`.
 - Soft deadline: none; `course/syllabus.md` and `course/rules.md` give Week 4 a single hard deadline.
 - Original Week 4 deadline: Saturday 24 October 2026, 23:59, as the pinned `course/syllabus.md` and `assignments/assignment-4.md` state it; `course/rules.md` gives the Saturday-at-23:59 policy, not the date.

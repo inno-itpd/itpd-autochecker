@@ -23,10 +23,11 @@
 │   ├── grading-policy.md            # General grading policy
 │   ├── compliance-feedback-format.md  # Canonical feedback report format
 │   └── semantic-feedback-format.md # Companion semantic feedback file
-├── A<N>/
-│   ├── grading_prompt.md      # Segments and status guide for the assignment
-│   ├── extract_feedback.py    # Feedback → dev.md + feedback_release.csv
-│   └── itpd/                  # Course repo submodule pinned to the reviewed commit
+├── assignments/
+│   └── A<N>/
+│       ├── grading_prompt.md      # Segments and status guide for the assignment
+│       ├── extract_feedback.py    # Feedback → dev.md + feedback_release.csv
+│       └── itpd/                  # Course repo submodule pinned to the reviewed commit
 ├── tools/autochecker/        # Report parsing, rendering, validation, extraction, PDF/evidence/privacy/link logic
 ├── scripts/                   # Per-team fetch, evidence, check, privacy, link, render, and regrade CLIs
 ├── tests/                     # pytest suite
@@ -67,14 +68,14 @@
   The instructor decides the grade.
 - The compliance agent gets only the Moodle PDF; there is no ZIP.
   The PDF carries a permalink to `reports/week-NN/README.md` at the full SHA, and the compliance agent fetches the snapshot from GitHub at that SHA.
-- `A<N>/itpd` pins the course repository (`inno-itpd/itpd`) at the commit the assignment is reviewed against.
+- `assignments/A<N>/itpd` pins the course repository (`inno-itpd/itpd`) at the commit the assignment is reviewed against.
   A1 is pinned to `fe58ba7`, the version published at the Week 1 deadline; A2 to `a949e8d`, A3 to `23b22a6`, the merge of `week-3` on 2026-10-14, A4 to `35c9294`, the merge of `week-4` on 2026-10-21, A5 to `0173b82`, the merge of `week-5` on 2026-10-28, A6 to `312fb2f`, the merge of `week-6` on 2026-11-04, A7 to `d7bcb1b`, the merge of `week-7` on 2026-11-12, A8 to `753d81e`, the merge of `week-8` on 2026-11-17, and A9 and A10 to `33e889a`, the merge of `week-9` on 2026-11-26, which carries the final Week 10 materials.
   A4's Week 4 deadline was extended after the pin: Sunday 25 October 2026 for every team except `Team 2 - OK_10938_assignsubmission_file`, which has Monday 26 October 2026.
   Week 6's deadline is Sunday 8 November 2026 for every team, and `SPRINT-06`'s due date follows it rather than the usual Saturday.
   Week 7's deadline is Sunday 15 November 2026 for every team, and `SPRINT-07`'s due date follows it too.
   Week 9's deadline is Sunday 29 November 2026 for every team, and `SPRINT-09`'s due date follows it.
   Week 10's deadline is Sunday 6 December 2026 for every team, and `SPRINT-10`'s due date follows it.
-  `A4/grading_prompt.md`, `A6/grading_prompt.md`, `A7/grading_prompt.md`, and `A9/grading_prompt.md` record the deadline exceptions and `assignment_config.py` carries the cutoffs.
+  `assignments/A4/grading_prompt.md`, `assignments/A6/grading_prompt.md`, `assignments/A7/grading_prompt.md`, and `assignments/A9/grading_prompt.md` record the deadline exceptions and `assignment_config.py` carries the cutoffs.
 
 ## Workflow
 
@@ -96,7 +97,7 @@ If a command must run from elsewhere, pass `--config-file <repo>/uv.toml` or set
    The semantic file is report-only: the extractor ignores it.
 6. Check batch readiness before extraction: run `list_agents` and stop while any compliance or semantic agent for the batch is still running, then run `uv run python scripts/check_batch_ready.py A<N> [--active "<team_dir>" ...]`, passing every team `list_agents` still reports as running or registered.
    Refuse extraction while the gate exits non-zero.
-7. Run `uv run python A<N>/extract_feedback.py` to regenerate `dev.md` and `feedback_release.csv`.
+7. Run `uv run python assignments/A<N>/extract_feedback.py` to regenerate `dev.md` and `feedback_release.csv`.
    A team whose resume budget was spent and never finished is left out of both exports and named in the extractor warnings.
    A team with no submission file under `submissions/<team_dir>/` (no PDF and no Markdown wrapper) is a non-submission: the extractor omits it from both exports and names it in the warnings.
 8. Review the extractor warnings and fix malformed reports.
@@ -114,14 +115,14 @@ A regrade is a first-class compliance mode, not a re-render of the saved report.
    The report hash changed, so the saved semantic file is stale; the compliance agent never edits it.
 4. Keep one writer per team: interrupt a duplicate before resuming a session, and never run a second regrade beside one that is still running.
 5. Check batch readiness as in the workflow above, passing every team `list_agents` still reports as running or registered with `--active`.
-6. Validate the changed reports, run `markdownlint-cli2 --fix`, and re-run `A<N>/extract_feedback.py`.
+6. Validate the changed reports, run `markdownlint-cli2 --fix`, and re-run `assignments/A<N>/extract_feedback.py`.
    The optional `## Suggested next steps` section is report-only: `dev.md` and `feedback_release.csv` keep exporting `## Summary` alone.
    The semantic companion is report-only too.
 
 ## Reviewing teams with the compliance agent
 
 `agents/compliance-agent.md` is the executable prompt for one team.
-It uses `{ASSIGNMENT_DIR}` (for example `A1`), `{TEAM_DIR}` (the exact submission directory name, including spaces and parentheses), and `{TEAM_WORK}` (the absolute path of `itpd-assignments-feedback/{ASSIGNMENT_DIR}/work/{TEAM_DIR}`) as placeholders.
+It uses `{ASSIGNMENT_DIR}` (the assignment id, for example `A1`; its directory is `assignments/{ASSIGNMENT_DIR}`), `{TEAM_DIR}` (the exact submission directory name, including spaces and parentheses), and `{TEAM_WORK}` (the absolute path of `itpd-assignments-feedback/{ASSIGNMENT_DIR}/work/{TEAM_DIR}`) as placeholders.
 
 When the user asks to review or re-review teams:
 
@@ -293,15 +294,15 @@ Decision rules:
 
 ## Adding a new assignment
 
-1. `git submodule add https://github.com/inno-itpd/itpd A<N>/itpd`, then check out the commit the assignment is reviewed against.
-2. Write `A<N>/grading_prompt.md` with `## Authoritative sources`, `## Assignment parameters` (with the `- S<n>: <name>` lines), and `## Status guide`.
+1. `git submodule add https://github.com/inno-itpd/itpd assignments/A<N>/itpd`, then check out the commit the assignment is reviewed against.
+2. Write `assignments/A<N>/grading_prompt.md` with `## Authoritative sources`, `## Assignment parameters` (with the `- S<n>: <name>` lines), and `## Status guide`.
    Add a `## Semantic feedback` section only when the assignment has semantic dimensions; the semantic agent reads only that section of the prompt.
 3. Add `A<N>` to `tools/autochecker/assignment_config.py`: segment names identical to the prompt, plus `primary_index`, `week_window_start`, and `issue_cutoff` as ISO 8601 Innopolis (UTC+3) strings.
    Add `team_issue_cutoffs`, keyed by the exact `submissions/` directory name, when one team's deadline differs from the assignment's; `issue_cutoff_for` returns the team's value.
    Add `semantic_dimensions` only when the prompt defines the `## Semantic feedback` section; the semantic pass is launched only for those assignments.
    The grading prompt states the same per-team rule, so keep the two in step.
    `scripts/fetch_team_snapshot.py`, `collect_github_evidence.py`, `scan_privacy.py`, `check_compliance_feedback.py`, and `render_feedback_report.py` all read this config.
-4. Copy `A1/extract_feedback.py` to `A<N>/` and change `ASSIGNMENT`.
+4. Copy `assignments/A1/extract_feedback.py` to `assignments/A<N>/` and change `ASSIGNMENT`.
 5. Create `itpd-assignments-feedback/A<N>/feedback/` when the first report needs it; the report renderer creates the directory, so no placeholder file is needed.
 6. Smoke-check the helpers against one submission: `uv run python scripts/preflight.py`, then `uv run python scripts/fetch_team_snapshot.py A<N> "<team_dir>"` and `uv run python scripts/collect_github_evidence.py A<N> "<team_dir>"`.
 

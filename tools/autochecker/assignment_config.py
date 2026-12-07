@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-# Segment names must match the `- S<n>: <name>` lines in `A<N>/grading_prompt.md` exactly.
+# Segment names must match the `- S<n>: <name>` lines in `assignments/A<N>/grading_prompt.md` exactly.
 # `week_window_start` is 00:00 on the first day of the assignment's week and
 # `issue_cutoff` is its hard deadline, both ISO 8601 in Innopolis time (UTC+3),
 # the only timezone the course states, so the deadline facts live in one place.

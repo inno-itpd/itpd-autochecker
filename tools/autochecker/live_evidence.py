@@ -3,7 +3,7 @@
 The A2 grading prompt's procedure step 5 defines the gh calls, their field
 lists, and the limit per call.  Those lists are constants here, so the
 collector and the prompt cannot drift apart; ``tests/test_live_evidence.py``
-checks them against ``A2/grading_prompt.md``.
+checks them against ``assignments/A2/grading_prompt.md``.
 
 The collector reads ``itpd-assignments-feedback/<assignment>/work/<team_dir>/pdf-info.json``
 (written by ``scripts/fetch_team_snapshot.py``) for the repository and the

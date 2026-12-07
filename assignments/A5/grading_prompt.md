@@ -9,40 +9,40 @@ This file states only what is specific to Assignment 5 and does not repeat those
 ## Authoritative sources
 
 All paths are in the course-materials submodule, pinned at itpd commit `0173b82dfb82e515457a1074970c116760490c79`.
-If the checked-out submodule differs from that commit, read each file with `git -C A5/itpd show 0173b82dfb82e515457a1074970c116760490c79:<path>`.
+If the checked-out submodule differs from that commit, read each file with `git -C assignments/A5/itpd show 0173b82dfb82e515457a1074970c116760490c79:<path>`.
 
-- `A5/itpd/assignments/assignment-5.md` — the student-facing brief: Parts 1–12, What Good Looks Like, the repository report contents, the Moodle report contents, the submission procedure, and the checklist.
-- `A5/itpd/requirements/general-requirements.md` — artifact terms, the `reports/week-NN/` vs `docs/` split, the identifier rules including `QRT-nn` and the pair `QR-01 QRT-02`, and how a later week cites an earlier action point.
-- `A5/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` with `## Milestones`, `## Sprints`, `## Releases`, and `## Quality Requirement Testing Plan`; the `**Due:**`, `**Sprints:**`, `**Advances:**`, `**Planned Velocity:**`, and `**Actual Velocity:**` fields; and the `REL-nn` block with `**Released:**` and `**Checked QRs:**`.
-- `A5/itpd/requirements/sprint-ceremonies-requirements.md` — sprint planning, product backlog refinement, estimation, the Sprint Review, and the retrospective with its four sections, row counts, and columns.
-- `A5/itpd/requirements/issue-tracking-requirements.md` — scheduling as the sprint's GitHub milestone, the `Responsible` and `Accountable` fields, the matching assignees, and the public GitHub project.
-- `A5/itpd/requirements/user-stories-requirements.md` — the story issue's `User Story` type, its `MoSCoW` value, its checkbox `AC-nn` criteria, and `### Specified by`.
-- `A5/itpd/requirements/task-issues-requirements.md` — the `Task` issue type, its `### Requirements`, and the pull request that closes it.
-- `A5/itpd/requirements/quality-requirements-requirements.md` — the `QR-nn` file, the six-part scenario, the `## QRT-nn` section and its fields, the four levels and the environment each runs in, the index, and the Week 5 index rules.
-- `A5/itpd/requirements/functional-requirements-requirements.md` — the `FR-nnn` file that owns a capability's behavior, which a feature entry links as `**Behavior:**`.
-- `A5/itpd/requirements/architecture-requirements.md` — `docs/architecture/README.md`, its drivers, and its ADR index, which the Sprint Review and a feature entry reach.
-- `A5/itpd/requirements/adr-requirements.md` — the `ADR-nnn` record a feature entry links as `**Decisions:**`, and its `**Addresses:**` list.
-- `A5/itpd/requirements/product-vision-requirements.md` — the vision's boundary and system context, which make a deployment claim a claim about the product.
-- `A5/itpd/requirements/customer-meetings-requirements.md` — the weekly meeting as the Sprint Review, showing the deployed production instance and each implemented test's result at its level, the script, the report's `## Previous action points` and `## Previous open questions`, and the transcript.
-- `A5/itpd/requirements/decisions-requirements.md` — the `DEC-nnn` entry, its `**Source:**`, and what cites it.
-- `A5/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, the release title, and the user-facing body that ends with the `Full changelog` line.
-- `A5/itpd/requirements/weekly-report-requirements.md` — the weekly public report and its coverage table, the AI usage report, declaring deviations, and the Moodle PDF.
-- `A5/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only including the VM's addresses, and screenshot sanitization.
-- `A5/itpd/requirements/glossary-requirements.md` — `docs/glossary.md` and the terms a feature entry links at first use.
-- `A5/itpd/requirements/agent-instructions-requirements.md` — the team's root `AGENTS.md`, read for what it states and as an AI trace.
-- `A5/itpd/requirements/pull-requests-requirements.md` — every change through a pull request, one change per pull request, review and approval, and closing a task issue.
-- `A5/itpd/requirements/repository-requirements.md` — the link check, the Markdown check, `actionlint`, the five product-code checks, pinning third-party actions, and the four environments with the manual deployment on the university VM.
-- `A5/itpd/requirements/definition-of-done-requirements.md` — `docs/definition-of-done.md` and the `## Pull Request` list the Week 5 checks join.
-- `A5/itpd/requirements/minimum-usable-product-requirements.md` — the core task a production deploy verifies.
-- `A5/itpd/requirements/features-requirements.md` — `docs/features.md`: where the page lives, its flat capability entries, the `**Stories:**`, `**Behavior:**`, and `**Decisions:**` links, the same-pull-request rule, and the Week 5 minimum.
-- `A5/itpd/guides/quality-requirement-tests.md` — the method for turning a response measure into a test, choosing its level, running it in the right environment, and recording its row.
-- `A5/itpd/guides/deployment-and-environments.md` — the method for the environment map, the VM, the configuration, the staging and production deploys, the verification, the rollback, and the runbook.
-- `A5/itpd/guides/quality-and-architecture.md` — the method for the quality requirements and, in Step 8, the feature page.
-- `A5/itpd/guides/planning-and-tracking.md` — the method for the milestones, the sprints, the release order, the release body, and the retrospective.
-- `A5/itpd/guides/validating-with-the-customer.md` — the method for the meeting's target, questions, agenda, roles, and tracing what changed.
-- `A5/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the Saturday-at-23:59 deadline policy.
-- `A5/itpd/course/syllabus.md` — the Week 5 objectives and deliverables, the hard deadline, and the following week's hard deadline.
-- `A5/itpd/AGENTS.md` — course terminology and the `docs/` destination map, which puts `docs/deployment.md` and `docs/features.md` in Week 5.
+- `assignments/A5/itpd/assignments/assignment-5.md` — the student-facing brief: Parts 1–12, What Good Looks Like, the repository report contents, the Moodle report contents, the submission procedure, and the checklist.
+- `assignments/A5/itpd/requirements/general-requirements.md` — artifact terms, the `reports/week-NN/` vs `docs/` split, the identifier rules including `QRT-nn` and the pair `QR-01 QRT-02`, and how a later week cites an earlier action point.
+- `assignments/A5/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` with `## Milestones`, `## Sprints`, `## Releases`, and `## Quality Requirement Testing Plan`; the `**Due:**`, `**Sprints:**`, `**Advances:**`, `**Planned Velocity:**`, and `**Actual Velocity:**` fields; and the `REL-nn` block with `**Released:**` and `**Checked QRs:**`.
+- `assignments/A5/itpd/requirements/sprint-ceremonies-requirements.md` — sprint planning, product backlog refinement, estimation, the Sprint Review, and the retrospective with its four sections, row counts, and columns.
+- `assignments/A5/itpd/requirements/issue-tracking-requirements.md` — scheduling as the sprint's GitHub milestone, the `Responsible` and `Accountable` fields, the matching assignees, and the public GitHub project.
+- `assignments/A5/itpd/requirements/user-stories-requirements.md` — the story issue's `User Story` type, its `MoSCoW` value, its checkbox `AC-nn` criteria, and `### Specified by`.
+- `assignments/A5/itpd/requirements/task-issues-requirements.md` — the `Task` issue type, its `### Requirements`, and the pull request that closes it.
+- `assignments/A5/itpd/requirements/quality-requirements-requirements.md` — the `QR-nn` file, the six-part scenario, the `## QRT-nn` section and its fields, the four levels and the environment each runs in, the index, and the Week 5 index rules.
+- `assignments/A5/itpd/requirements/functional-requirements-requirements.md` — the `FR-nnn` file that owns a capability's behavior, which a feature entry links as `**Behavior:**`.
+- `assignments/A5/itpd/requirements/architecture-requirements.md` — `docs/architecture/README.md`, its drivers, and its ADR index, which the Sprint Review and a feature entry reach.
+- `assignments/A5/itpd/requirements/adr-requirements.md` — the `ADR-nnn` record a feature entry links as `**Decisions:**`, and its `**Addresses:**` list.
+- `assignments/A5/itpd/requirements/product-vision-requirements.md` — the vision's boundary and system context, which make a deployment claim a claim about the product.
+- `assignments/A5/itpd/requirements/customer-meetings-requirements.md` — the weekly meeting as the Sprint Review, showing the deployed production instance and each implemented test's result at its level, the script, the report's `## Previous action points` and `## Previous open questions`, and the transcript.
+- `assignments/A5/itpd/requirements/decisions-requirements.md` — the `DEC-nnn` entry, its `**Source:**`, and what cites it.
+- `assignments/A5/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, the release title, and the user-facing body that ends with the `Full changelog` line.
+- `assignments/A5/itpd/requirements/weekly-report-requirements.md` — the weekly public report and its coverage table, the AI usage report, declaring deviations, and the Moodle PDF.
+- `assignments/A5/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only including the VM's addresses, and screenshot sanitization.
+- `assignments/A5/itpd/requirements/glossary-requirements.md` — `docs/glossary.md` and the terms a feature entry links at first use.
+- `assignments/A5/itpd/requirements/agent-instructions-requirements.md` — the team's root `AGENTS.md`, read for what it states and as an AI trace.
+- `assignments/A5/itpd/requirements/pull-requests-requirements.md` — every change through a pull request, one change per pull request, review and approval, and closing a task issue.
+- `assignments/A5/itpd/requirements/repository-requirements.md` — the link check, the Markdown check, `actionlint`, the five product-code checks, pinning third-party actions, and the four environments with the manual deployment on the university VM.
+- `assignments/A5/itpd/requirements/definition-of-done-requirements.md` — `docs/definition-of-done.md` and the `## Pull Request` list the Week 5 checks join.
+- `assignments/A5/itpd/requirements/minimum-usable-product-requirements.md` — the core task a production deploy verifies.
+- `assignments/A5/itpd/requirements/features-requirements.md` — `docs/features.md`: where the page lives, its flat capability entries, the `**Stories:**`, `**Behavior:**`, and `**Decisions:**` links, the same-pull-request rule, and the Week 5 minimum.
+- `assignments/A5/itpd/guides/quality-requirement-tests.md` — the method for turning a response measure into a test, choosing its level, running it in the right environment, and recording its row.
+- `assignments/A5/itpd/guides/deployment-and-environments.md` — the method for the environment map, the VM, the configuration, the staging and production deploys, the verification, the rollback, and the runbook.
+- `assignments/A5/itpd/guides/quality-and-architecture.md` — the method for the quality requirements and, in Step 8, the feature page.
+- `assignments/A5/itpd/guides/planning-and-tracking.md` — the method for the milestones, the sprints, the release order, the release body, and the retrospective.
+- `assignments/A5/itpd/guides/validating-with-the-customer.md` — the method for the meeting's target, questions, agenda, roles, and tracing what changed.
+- `assignments/A5/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the Saturday-at-23:59 deadline policy.
+- `assignments/A5/itpd/course/syllabus.md` — the Week 5 objectives and deliverables, the hard deadline, and the following week's hard deadline.
+- `assignments/A5/itpd/AGENTS.md` — course terminology and the `docs/` destination map, which puts `docs/deployment.md` and `docs/features.md` in Week 5.
 
 Apply every rule marked `**Since: W1**`, `**Since: W2**`, `**Since: W3**`, `**Since: W4**`, or `**Since: W5**`.
 No rule in the pinned materials carries a `**Since: W6**` or later marker, so nothing is excluded by a later marker; the analytics, usability testing, and configuration management the syllabus schedules from Week 6 on are not Assignment 5 deliverables, and their absence is never a shortfall.
@@ -51,7 +51,7 @@ No rule in the pinned materials carries a `**Since: W6**` or later marker, so no
 
 - Report title: `# Assignment 5 Compliance Feedback`
 - Week: `W5`
-- Course materials: `A5/itpd` at `0173b82dfb82e515457a1074970c116760490c79`
+- Course materials: `assignments/A5/itpd` at `0173b82dfb82e515457a1074970c116760490c79`
 - Primary index artifact: `reports/week-05/README.md` at the snapshot, as named in Assignment Report In The Repository and in Moodle item 3 of `assignment-5.md`.
 - Week window: from Friday 23 October 2026, 00:00 Innopolis time, `2026-10-23T00:00:00+03:00`.
   The syllabus gives the Week 5 class week as 23 to 29 October 2026; the submission is due on the Saturday after it, and the window runs from that Friday to `ISSUE_CUTOFF`.

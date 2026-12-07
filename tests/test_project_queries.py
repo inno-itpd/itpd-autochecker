@@ -2,9 +2,9 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from tests.conftest import ROOT
+from tests.conftest import ASSIGNMENTS, ROOT
 
-PROMPT = ROOT / "A3" / "grading_prompt.md"
+PROMPT = ASSIGNMENTS / "A3" / "grading_prompt.md"
 
 # These selections drifted from the live schema and are not documented routes:
 # the project description field is gone, the project fields connection is a

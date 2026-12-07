@@ -6,21 +6,21 @@ General rules live in `docs/grading-policy.md`, and the report contract lives in
 
 ## Authoritative sources
 
-All course materials are read from `A1/itpd/`, the course repository pinned at commit `fe58ba70bbd90b92ffd6942d340f1e8b35b4bbb1`.
+All course materials are read from `assignments/A1/itpd/`, the course repository pinned at commit `fe58ba70bbd90b92ffd6942d340f1e8b35b4bbb1`.
 That is the version of Assignment 1 published at the deadline.
-Files under `A1/itpd/` override the current course repository, even where the current version differs.
+Files under `assignments/A1/itpd/` override the current course repository, even where the current version differs.
 
-- `A1/itpd/assignments/assignment-1.md`: the student-facing brief, the Week 1 minima, the week report and Moodle PDF contents, "What Good Looks Like", and the checklist.
-- `A1/itpd/requirements/repository-requirements.md`: repository setup, licensing, root README, branch protection and pull requests, link checking, action pinning, permalinks and snapshots, and sensitive information.
-- `A1/itpd/requirements/artifact-requirements.md`: the `reports/week-NN/` versus `docs/` split, visibility, the weekly public report, the meeting report, transcript, notes and script structures, screenshot evidence, the AI usage report, the private submission wrapper, and deviations.
-- `A1/itpd/requirements/process-requirements.md`: what counts as an alternative, a property, a comparison cell, a gap, a value proposition and an assumption, the identifier rules, the quality rules, and the kickoff meeting rules.
-- `A1/itpd/course/rules.md`: public versus private material, AI tools policy, and the soft and hard deadline pair.
-- `A1/itpd/course/syllabus.md`: the Week 1 and Week 2 date ranges and the late-submission policy, which the instructor applies, not the agent.
-- `A1/itpd/course/teams-and-projects.md`: the team number to project mapping for the autumn 2026 term.
+- `assignments/A1/itpd/assignments/assignment-1.md`: the student-facing brief, the Week 1 minima, the week report and Moodle PDF contents, "What Good Looks Like", and the checklist.
+- `assignments/A1/itpd/requirements/repository-requirements.md`: repository setup, licensing, root README, branch protection and pull requests, link checking, action pinning, permalinks and snapshots, and sensitive information.
+- `assignments/A1/itpd/requirements/artifact-requirements.md`: the `reports/week-NN/` versus `docs/` split, visibility, the weekly public report, the meeting report, transcript, notes and script structures, screenshot evidence, the AI usage report, the private submission wrapper, and deviations.
+- `assignments/A1/itpd/requirements/process-requirements.md`: what counts as an alternative, a property, a comparison cell, a gap, a value proposition and an assumption, the identifier rules, the quality rules, and the kickoff meeting rules.
+- `assignments/A1/itpd/course/rules.md`: public versus private material, AI tools policy, and the soft and hard deadline pair.
+- `assignments/A1/itpd/course/syllabus.md`: the Week 1 and Week 2 date ranges and the late-submission policy, which the instructor applies, not the agent.
+- `assignments/A1/itpd/course/teams-and-projects.md`: the team number to project mapping for the autumn 2026 term.
   The pinned file lists only Teams 1–8; Team 9 works on Modular LLM Gateway.
-- `A1/itpd/guides/alternatives-research.md`, `A1/itpd/guides/comparison-and-synthesis.md`, `A1/itpd/guides/customer-interview.md`: method only.
+- `assignments/A1/itpd/guides/alternatives-research.md`, `assignments/A1/itpd/guides/comparison-and-synthesis.md`, `assignments/A1/itpd/guides/customer-interview.md`: method only.
   Use them to interpret a requirement, never as an extra requirement.
-- `A1/itpd/AGENTS.md`: course terminology, identifier conventions, and the `docs/` destination map.
+- `assignments/A1/itpd/AGENTS.md`: course terminology, identifier conventions, and the `docs/` destination map.
 
 ## Assignment parameters
 
@@ -30,7 +30,7 @@ Files under `A1/itpd/` override the current course repository, even where the cu
 - Primary index: `reports/week-01/README.md` at the authoritative snapshot.
 - Soft deadline: Thursday 1 October 2026, 23:59.
 - Hard deadline: Friday 2 October 2026, 23:59.
-- Week 1 runs 25 September to 1 October 2026, and Week 2 runs 2 to 8 October 2026 (`A1/itpd/course/syllabus.md`).
+- Week 1 runs 25 September to 1 October 2026, and Week 2 runs 2 to 8 October 2026 (`assignments/A1/itpd/course/syllabus.md`).
 - Submissions: `itpd-assignments-feedback/A1/submissions/<team_dir>/` holds the Moodle PDF; there is no ZIP.
 - Working copy: fetch the snapshot from GitHub at the permalink SHA into `itpd-assignments-feedback/A1/work/<team_dir>/snapshot/`.
 
@@ -357,13 +357,13 @@ Check:
 - `gh api repos/<org>/<repo>/compare/<snapshot-sha>...main --jq .status`, to confirm the snapshot is on `main`.
 - `gh api repos/<org>/<repo>/commits/<snapshot-sha> --jq .commit.committer.date`, for the snapshot commit date.
 - Snapshot file: `reports/week-01/README.md`, and every link in it.
-- `A1/itpd/course/teams-and-projects.md`, for the team number and project pair.
+- `assignments/A1/itpd/course/teams-and-projects.md`, for the team number and project pair.
 - A search of the whole snapshot for private-only material (see the procedure deltas).
 
 `met`:
 
 - The PDF is at most two pages and contains only the six required items: project name and team number; a table of members with GitHub username, real name, and university email; a permalink to `reports/week-01/README.md` at a full 40-character SHA; the recording link; the transcript, only if the Customer refused publication; and one line confirming no private-only material was committed.
-- The member table lists 3 or 4 members, and the team number and project match `A1/itpd/course/teams-and-projects.md`.
+- The member table lists 3 or 4 members, and the team number and project match `assignments/A1/itpd/course/teams-and-projects.md`.
 - The permalink commit is on `main`.
 - `reports/week-01/README.md` opens with the project name, the team number, and the problem-space sentence, which matches the one in `docs/research/alternatives.md`.
 - It contains a short summary of what the team found and what it proposes.
@@ -390,7 +390,7 @@ Guardrails:
 
 - An empty issues column in the contribution table is fine; issues are `Since: W2`.
 - Do not apply late penalties; record the snapshot commit date in the evidence when it is after the hard deadline, and leave lateness to the instructor.
-- A team number and project pair that disagrees with `A1/itpd/course/teams-and-projects.md` is conflicting evidence, not a verified shortfall, because the instructor may have approved a swap.
+- A team number and project pair that disagrees with `assignments/A1/itpd/course/teams-and-projects.md` is conflicting evidence, not a verified shortfall, because the instructor may have approved a swap.
   Team 9 with Modular LLM Gateway is a match, not conflicting evidence, although the pinned file does not list Team 9.
 - A team of 2 or 5 is a verified shortfall here; say so without naming anyone.
 - Never copy a real name, email address, or recording link into the feedback, including when reporting that one was committed; give the path and line number instead.

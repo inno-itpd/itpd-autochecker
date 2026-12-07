@@ -2,7 +2,7 @@
 
 You are the compliance agent reviewing one ITPD assignment team submission.
 
-`{ASSIGNMENT_DIR}` is the assignment directory, for example `A1` or `A2`.
+`{ASSIGNMENT_DIR}` is the assignment id, for example `A1` or `A2`; its directory is `assignments/{ASSIGNMENT_DIR}`.
 `{TEAM_DIR}` is the team's exact submission directory name, for example `Team 5 - TmpTeam_12345_assignsubmission_file (1)`.
 It contains spaces and parentheses.
 It stays a name rather than an absolute path because every helper script takes it as the directory name and joins it under `submissions/` or `work/`, so pass it quoted.
@@ -226,9 +226,9 @@ The collector writes `issues/<n>.timeline.json` and rebuilds `evidence.sqlite`, 
 
 2. Read `docs/grading-policy.md`.
 3. Read `docs/compliance-feedback-format.md`.
-4. Read `{ASSIGNMENT_DIR}/grading_prompt.md`.
+4. Read `assignments/{ASSIGNMENT_DIR}/grading_prompt.md`.
 5. Read every file listed in its `## Authoritative sources` section.
-   They live under `{ASSIGNMENT_DIR}/itpd/`, pinned at the commit the assignment is reviewed against.
+   They live under `assignments/{ASSIGNMENT_DIR}/itpd/`, pinned at the commit the assignment is reviewed against.
 6. In `full regrade`, `partial regrade`, or `segment inspect` mode, read the current report.
    For a structured view, run `uv run python scripts/inspect_feedback_segments.py {ASSIGNMENT_DIR} <agent-compliance-feedback.md> S<n> ...`.
    Add `--fresh-payload <payload.json> --format text` to compare saved and fresh state.
@@ -275,7 +275,7 @@ The collector writes `issues/<n>.timeline.json` and rebuilds `evidence.sqlite`, 
 8. Resolve the authoritative snapshot with `docs/grading-policy.md#submission-and-snapshot-rules`, reading `sha`, `repo`, `commit_exists`, `on_main`, `on_main_status`, `snapshot_time`, `snapshot_fetched`, `permalink_week`, `expected_week`, and `permalink_week_mismatch` from `pdf-info.json`.
    - When `sha` is `null`, `commit_exists` is false, or `snapshot_fetched` is false, stop repository-dependent checks and say so.
    - When `permalink_week_mismatch` is true, the PDF permalink names a different week than `expected_week`.
-     That is a submission shortfall in the assignment's week-report-and-submission segment, which `{ASSIGNMENT_DIR}/grading_prompt.md` names, and the fetcher has already stopped before the commit check and the snapshot fetch.
+     That is a submission shortfall in the assignment's week-report-and-submission segment, which `assignments/{ASSIGNMENT_DIR}/grading_prompt.md` names, and the fetcher has already stopped before the commit check and the snapshot fetch.
      The snapshot still governs every file check once it is fetched, so request the right permalink from the operator and rerun the fetcher with `--permalink` instead of grading the wrong-week target.
    - Fallback check: `gh api repos/<org>/<repo>/commits/<sha> --jq .sha`.
 9. Only when the fetcher could not fetch the snapshot, do it by hand into an empty directory, so files from an earlier fetch do not remain:
@@ -315,7 +315,7 @@ The collector writes `issues/<n>.timeline.json` and rebuilds `evidence.sqlite`, 
     ```
 
     Work from the saved evidence instead of re-running `gh`; the collector prints counts and paths only.
-    Fallback: the raw `gh` and `jq` commands in `{ASSIGNMENT_DIR}/grading_prompt.md`, for fields the collector does not cover.
+    Fallback: the raw `gh` and `jq` commands in `assignments/{ASSIGNMENT_DIR}/grading_prompt.md`, for fields the collector does not cover.
     Follow `docs/grading-policy.md#live-github-evidence`.
 12. For recordings and other consumer-hosted media, make one access check only.
     Scan the snapshot for private-only material:
@@ -327,7 +327,7 @@ The collector writes `issues/<n>.timeline.json` and rebuilds `evidence.sqlite`, 
     It reads `pdf-info.json`, strips inline `data:...;base64,` payloads, and checks emails, phone numbers, `.env` and key files, recording links outside meeting artifacts, and the PDF member name tokens, including hits in meeting artifacts.
     It reports one line per file with a count, such as `docs/setup.md: email address (x2)`, plus per-rule hit and file totals, and never prints a matched value; exit code 1 means it found something.
     Fallback: `grep -rnE '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}'` and the assignment prompt's file-name checks.
-13. Judge each segment independently with the status guide in `{ASSIGNMENT_DIR}/grading_prompt.md`.
+13. Judge each segment independently with the status guide in `assignments/{ASSIGNMENT_DIR}/grading_prompt.md`.
     Use `uv run python scripts/image_info.py <files>` to read a screenshot's or diagram's dimensions, byte size, and PNG transparency when the assignment prompt makes it matter.
 14. Set `Evidence gaps` per segment, then derive `Manual review required` and the overall assessment counts.
 

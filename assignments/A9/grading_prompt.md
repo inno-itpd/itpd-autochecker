@@ -15,25 +15,25 @@ The pitch deck, the final handoff, the project reflection, and the final reposit
 ## Authoritative sources
 
 All paths are in the course-materials submodule, pinned at itpd commit `33e889a8617d04a1c31c4ab395c75cf15224ad4e`.
-If the checked-out submodule differs from that commit, read each file with `git -C A9/itpd show 33e889a8617d04a1c31c4ab395c75cf15224ad4e:<path>`.
+If the checked-out submodule differs from that commit, read each file with `git -C assignments/A9/itpd show 33e889a8617d04a1c31c4ab395c75cf15224ad4e:<path>`.
 
-- `A9/itpd/assignments/assignment-9.md` — the student-facing brief: Parts 1–4, What Good Looks Like, the repository report, the Moodle report, the submission procedure, and the checklist.
-- `A9/itpd/requirements/user-acceptance-tests-requirements.md` — where the UAT record lives, the three initial tests and their replacement, the test record's fields, the run table, the two review sessions, the Sprint 10 rerun, and the full example.
-- `A9/itpd/requirements/weekly-report-requirements.md` — the weekly public report, the quality plan results, the threshold review, the AI usage report, declaring deviations, and the Submission 9 wrapper.
-- `A9/itpd/requirements/customer-meetings-requirements.md` — the meeting artifacts, every meeting's rules, showing working software, the final reviews, the permission questions, the script, the report, and the transcript.
-- `A9/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` and `docs/threshold-of-success.md`: the `SPRINT-09` and `SPRINT-10` sections and their fields, the `REL-09` block, the quality requirement testing plan, and the threshold review rules.
-- `A9/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, the release title, the upgrade note, and the `Full changelog` line.
-- `A9/itpd/requirements/repository-requirements.md` — the environments and the Sprint 9 deployment, permalinks and snapshots, and the final repository state that Week 10 owns.
-- `A9/itpd/requirements/visibility-requirements.md` — the sensitive-information reference, the Week 9 visibility table, the usability-data repository, and the plan for deleting private usability data.
-- `A9/itpd/requirements/general-requirements.md` — artifact locations, the `UAT-nn` identifier rules, the Week 9 report table, and the handoff terminology.
-- `A9/itpd/requirements/issue-tracking-requirements.md` — scheduling, the UAT task issues, and the Sprint 9 close's issue disposition.
-- `A9/itpd/requirements/task-issues-requirements.md` — the task issue's form, acceptance criteria, `Responsible` and `Accountable`, and closing pull request.
-- `A9/itpd/requirements/sprint-ceremonies-requirements.md` — the Sprint 9 planning and refinement, the Sprint Review, and the retrospective.
-- `A9/itpd/requirements/quality-requirements-requirements.md` — the `QR-nn` file, the `QRT-nn` test, its levels, and the testing plan's evidence.
-- `A9/itpd/requirements/decisions-requirements.md` — the `DEC-nnn` entry and how a decision is quoted.
-- `A9/itpd/guides/final-sprints.md` — the method for the Sprint 9 plan, script, review, results, release, and close.
-- `A9/itpd/course/syllabus.md` — the Week 9 objectives and deliverables, the Friday 20 November to Thursday 26 November class week, the Sunday 29 November deadline, and the Week 10 deadline.
-- `A9/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the deadline policy.
+- `assignments/A9/itpd/assignments/assignment-9.md` — the student-facing brief: Parts 1–4, What Good Looks Like, the repository report, the Moodle report, the submission procedure, and the checklist.
+- `assignments/A9/itpd/requirements/user-acceptance-tests-requirements.md` — where the UAT record lives, the three initial tests and their replacement, the test record's fields, the run table, the two review sessions, the Sprint 10 rerun, and the full example.
+- `assignments/A9/itpd/requirements/weekly-report-requirements.md` — the weekly public report, the quality plan results, the threshold review, the AI usage report, declaring deviations, and the Submission 9 wrapper.
+- `assignments/A9/itpd/requirements/customer-meetings-requirements.md` — the meeting artifacts, every meeting's rules, showing working software, the final reviews, the permission questions, the script, the report, and the transcript.
+- `assignments/A9/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` and `docs/threshold-of-success.md`: the `SPRINT-09` and `SPRINT-10` sections and their fields, the `REL-09` block, the quality requirement testing plan, and the threshold review rules.
+- `assignments/A9/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, the release title, the upgrade note, and the `Full changelog` line.
+- `assignments/A9/itpd/requirements/repository-requirements.md` — the environments and the Sprint 9 deployment, permalinks and snapshots, and the final repository state that Week 10 owns.
+- `assignments/A9/itpd/requirements/visibility-requirements.md` — the sensitive-information reference, the Week 9 visibility table, the usability-data repository, and the plan for deleting private usability data.
+- `assignments/A9/itpd/requirements/general-requirements.md` — artifact locations, the `UAT-nn` identifier rules, the Week 9 report table, and the handoff terminology.
+- `assignments/A9/itpd/requirements/issue-tracking-requirements.md` — scheduling, the UAT task issues, and the Sprint 9 close's issue disposition.
+- `assignments/A9/itpd/requirements/task-issues-requirements.md` — the task issue's form, acceptance criteria, `Responsible` and `Accountable`, and closing pull request.
+- `assignments/A9/itpd/requirements/sprint-ceremonies-requirements.md` — the Sprint 9 planning and refinement, the Sprint Review, and the retrospective.
+- `assignments/A9/itpd/requirements/quality-requirements-requirements.md` — the `QR-nn` file, the `QRT-nn` test, its levels, and the testing plan's evidence.
+- `assignments/A9/itpd/requirements/decisions-requirements.md` — the `DEC-nnn` entry and how a decision is quoted.
+- `assignments/A9/itpd/guides/final-sprints.md` — the method for the Sprint 9 plan, script, review, results, release, and close.
+- `assignments/A9/itpd/course/syllabus.md` — the Week 9 objectives and deliverables, the Friday 20 November to Thursday 26 November class week, the Sunday 29 November deadline, and the Week 10 deadline.
+- `assignments/A9/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the deadline policy.
 
 Apply every rule marked `**Since: W1**` through `**Since: W9**`.
 A rule marked `**Since: W10**` is outside this rubric: the final handoff package, the final report, the project reflection, the UAT rerun at the handoff, the deletion of private usability data, the code freeze, and the final repository state are Week 10 deliverables.
@@ -43,7 +43,7 @@ Their absence is never an Assignment 9 shortfall, and the same rule is never bor
 
 - Report title: `# Assignment 9 Compliance Feedback`
 - Week: `W9`
-- Course materials: `A9/itpd` at `33e889a8617d04a1c31c4ab395c75cf15224ad4e`
+- Course materials: `assignments/A9/itpd` at `33e889a8617d04a1c31c4ab395c75cf15224ad4e`
 - Primary index artifact: `reports/week-09/README.md` at the snapshot, as named in Assignment Report In The Repository and in the Moodle item 2 of `assignment-9.md`.
 - Week window: from Friday 20 November 2026, 00:00 Innopolis time, `2026-11-20T00:00:00+03:00`.
   The syllabus gives the Week 9 class week as 20 to 26 November 2026; the review may be held through the days after the class week, and the submission is due on Sunday 29 November.

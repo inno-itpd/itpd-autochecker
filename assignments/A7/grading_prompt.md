@@ -9,32 +9,32 @@ This file states only what is specific to Assignment 7 and does not repeat those
 ## Authoritative sources
 
 All paths are in the course-materials submodule, pinned at itpd commit `d7bcb1b24c142df8377da11ac5a1b4854e317fba`.
-If the checked-out submodule differs from that commit, read each file with `git -C A7/itpd show d7bcb1b24c142df8377da11ac5a1b4854e317fba:<path>`.
+If the checked-out submodule differs from that commit, read each file with `git -C assignments/A7/itpd show d7bcb1b24c142df8377da11ac5a1b4854e317fba:<path>`.
 
-- `A7/itpd/assignments/assignment-7.md` — the student-facing brief: Parts 1–14, What Good Looks Like, the repository report contents, the Moodle report contents, the submission procedure, and the checklist.
-- `A7/itpd/requirements/usability-testing-requirements.md` — where the test lives, the test record and its index, the participant profile, the participants, the tasks, the protocol, the instruments, the instrumentation, the analysis, the consent, the private data repository, the public evidence, the results and findings, the triage, and the Week 8 execution.
-- `A7/itpd/requirements/weekly-report-requirements.md` — the weekly public report and its Week 7 `## Usability test` section, the AI usage report, declaring deviations, and the Moodle PDF.
-- `A7/itpd/requirements/quality-requirements-requirements.md` — the `QR-nn` file, the six-part scenario, the `## QRT-nn` section, the four test levels, the Week 7 usability requirement and its manual test, the index, and the matrix.
-- `A7/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` with `## Sprints`, `## Releases`, and `## Quality Requirement Testing Plan`; the `**Due:**`, `**Sprint Backlog:**`, `**Planned Velocity:**`, and `**Actual Velocity:**` fields; the `REL-nn` block with `**Released:**` and `**Checked QRs:**`.
-- `A7/itpd/requirements/sprint-ceremonies-requirements.md` — sprint planning, product backlog refinement, estimation, the Sprint Review, and the retrospective with its four sections, row counts, and columns.
-- `A7/itpd/requirements/customer-meetings-requirements.md` — the weekly meeting as the Sprint Review, the design review's showing rules, the permission questions, the script, the report's `## Previous action points` and `## Previous open questions`, and the transcript.
-- `A7/itpd/requirements/analytics-requirements.md` — `docs/analytics.md`, the event table as the one registry, the `source` field and its `usability-test` value, and the Week 7 rule that the test adds the events its tasks need.
-- `A7/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only, the private usability-data repository and recordings folder, screenshot sanitization, and telemetry and personal data.
-- `A7/itpd/requirements/repository-requirements.md` — the link check and its exclusions, permalinks and snapshots, CI, the environments, and the private usability-data repository.
-- `A7/itpd/requirements/risks-requirements.md` — `docs/risks.md`, the risk's fields, the ratings, and the contingency.
-- `A7/itpd/requirements/glossary-requirements.md` — `docs/glossary.md` and the term's one-sentence definition.
-- `A7/itpd/requirements/general-requirements.md` — artifact and measurement terms, the `reports/week-NN/` vs `docs/` split, the identifier rules including `UT-nn` and `P-nn`, and traceability into later weeks.
-- `A7/itpd/requirements/task-issues-requirements.md` — the `Task` issue type, its `### Requirements` section, and the pull request that closes it.
-- `A7/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, the release title, and the upgrade note that ends with the `Full changelog` line.
-- `A7/itpd/requirements/agent-instructions-requirements.md` — the team's root `AGENTS.md`, read as an AI trace.
-- `A7/itpd/requirements/issue-tracking-requirements.md` — scheduling as the sprint's GitHub milestone, the `Responsible` and `Accountable` fields, the `Priority` field, and the matching assignees.
-- `A7/itpd/requirements/pull-requests-requirements.md` — every change through a pull request, review and approval, and closing a task issue.
-- `A7/itpd/guides/usability-testing.md` — the method for the test record, the participants, the tasks, the instruments, the instrumentation, the consent, the private data repository, the sessions, the results, the triage, and the retention.
-- `A7/itpd/guides/validating-with-the-customer.md` — the method for the meeting's target, questions, agenda, roles, and tracing what changed.
-- `A7/itpd/guides/planning-and-tracking.md` — the method for the sprints, the release order, the release body, and the retrospective.
-- `A7/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the deadline policy including the Week 7 Sunday.
-- `A7/itpd/course/syllabus.md` — the Week 7 objectives and deliverables, the Sunday 15 November deadline, and the Week 8 deadline.
-- `A7/itpd/AGENTS.md` — course terminology and the `docs/` destination map, which puts `docs/usability-tests/` in Week 7.
+- `assignments/A7/itpd/assignments/assignment-7.md` — the student-facing brief: Parts 1–14, What Good Looks Like, the repository report contents, the Moodle report contents, the submission procedure, and the checklist.
+- `assignments/A7/itpd/requirements/usability-testing-requirements.md` — where the test lives, the test record and its index, the participant profile, the participants, the tasks, the protocol, the instruments, the instrumentation, the analysis, the consent, the private data repository, the public evidence, the results and findings, the triage, and the Week 8 execution.
+- `assignments/A7/itpd/requirements/weekly-report-requirements.md` — the weekly public report and its Week 7 `## Usability test` section, the AI usage report, declaring deviations, and the Moodle PDF.
+- `assignments/A7/itpd/requirements/quality-requirements-requirements.md` — the `QR-nn` file, the six-part scenario, the `## QRT-nn` section, the four test levels, the Week 7 usability requirement and its manual test, the index, and the matrix.
+- `assignments/A7/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` with `## Sprints`, `## Releases`, and `## Quality Requirement Testing Plan`; the `**Due:**`, `**Sprint Backlog:**`, `**Planned Velocity:**`, and `**Actual Velocity:**` fields; the `REL-nn` block with `**Released:**` and `**Checked QRs:**`.
+- `assignments/A7/itpd/requirements/sprint-ceremonies-requirements.md` — sprint planning, product backlog refinement, estimation, the Sprint Review, and the retrospective with its four sections, row counts, and columns.
+- `assignments/A7/itpd/requirements/customer-meetings-requirements.md` — the weekly meeting as the Sprint Review, the design review's showing rules, the permission questions, the script, the report's `## Previous action points` and `## Previous open questions`, and the transcript.
+- `assignments/A7/itpd/requirements/analytics-requirements.md` — `docs/analytics.md`, the event table as the one registry, the `source` field and its `usability-test` value, and the Week 7 rule that the test adds the events its tasks need.
+- `assignments/A7/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only, the private usability-data repository and recordings folder, screenshot sanitization, and telemetry and personal data.
+- `assignments/A7/itpd/requirements/repository-requirements.md` — the link check and its exclusions, permalinks and snapshots, CI, the environments, and the private usability-data repository.
+- `assignments/A7/itpd/requirements/risks-requirements.md` — `docs/risks.md`, the risk's fields, the ratings, and the contingency.
+- `assignments/A7/itpd/requirements/glossary-requirements.md` — `docs/glossary.md` and the term's one-sentence definition.
+- `assignments/A7/itpd/requirements/general-requirements.md` — artifact and measurement terms, the `reports/week-NN/` vs `docs/` split, the identifier rules including `UT-nn` and `P-nn`, and traceability into later weeks.
+- `assignments/A7/itpd/requirements/task-issues-requirements.md` — the `Task` issue type, its `### Requirements` section, and the pull request that closes it.
+- `assignments/A7/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, the release title, and the upgrade note that ends with the `Full changelog` line.
+- `assignments/A7/itpd/requirements/agent-instructions-requirements.md` — the team's root `AGENTS.md`, read as an AI trace.
+- `assignments/A7/itpd/requirements/issue-tracking-requirements.md` — scheduling as the sprint's GitHub milestone, the `Responsible` and `Accountable` fields, the `Priority` field, and the matching assignees.
+- `assignments/A7/itpd/requirements/pull-requests-requirements.md` — every change through a pull request, review and approval, and closing a task issue.
+- `assignments/A7/itpd/guides/usability-testing.md` — the method for the test record, the participants, the tasks, the instruments, the instrumentation, the consent, the private data repository, the sessions, the results, the triage, and the retention.
+- `assignments/A7/itpd/guides/validating-with-the-customer.md` — the method for the meeting's target, questions, agenda, roles, and tracing what changed.
+- `assignments/A7/itpd/guides/planning-and-tracking.md` — the method for the sprints, the release order, the release body, and the retrospective.
+- `assignments/A7/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the deadline policy including the Week 7 Sunday.
+- `assignments/A7/itpd/course/syllabus.md` — the Week 7 objectives and deliverables, the Sunday 15 November deadline, and the Week 8 deadline.
+- `assignments/A7/itpd/AGENTS.md` — course terminology and the `docs/` destination map, which puts `docs/usability-tests/` in Week 7.
 
 Apply every rule marked `**Since: W1**` through `**Since: W7**`.
 No rule in the pinned materials carries a `**Since: W8**` marker that applies to Week 7, so nothing is excluded by a later marker; the Week 8 usability results and configuration management and the Week 9 pitch deck are not Assignment 7 deliverables, and their absence is never a shortfall.
@@ -43,7 +43,7 @@ No rule in the pinned materials carries a `**Since: W8**` marker that applies to
 
 - Report title: `# Assignment 7 Compliance Feedback`
 - Week: `W7`
-- Course materials: `A7/itpd` at `d7bcb1b24c142df8377da11ac5a1b4854e317fba`
+- Course materials: `assignments/A7/itpd` at `d7bcb1b24c142df8377da11ac5a1b4854e317fba`
 - Primary index artifact: `reports/week-07/README.md` at the snapshot, as named in Assignment Report In The Repository and in Moodle item 3 of `assignment-7.md`.
 - Week window: from Friday 6 November 2026, 00:00 Innopolis time, `2026-11-06T00:00:00+03:00`.
   The syllabus gives the Week 7 class week as 6 to 12 November 2026; the submission is due on the following Sunday, and the window runs from that Friday to `ISSUE_CUTOFF`.
@@ -574,7 +574,7 @@ Recommended items and the What Good Looks Like points are quality notes for the 
 **Guardrails:**
 
 - The sub-characteristic, the measure, and the bar are the team's choices among the allowed sets; the example median SEQ against a bar of at least five of seven is an example, not a rule.
-- The measure is a recorded measure and the criterion a statistic, per `A7/itpd/requirements/general-requirements.md#measurement-terminology`; a requirement that names a metric, an `SLI`, or a product-analytics number instead has not chosen one of the four.
+- The measure is a recorded measure and the criterion a statistic, per `assignments/A7/itpd/requirements/general-requirements.md#measurement-terminology`; a requirement that names a metric, an `SLI`, or a product-analytics number instead has not chosen one of the four.
 - The Week 4 and Week 5 requirements and tests are not re-graded on their own rules; this segment judges the new Week 7 requirement, its test, and its two rows.
 - The requirement's bar changing at the design review is S15's; the verdict, `Passes` or `Fails`, is Week 8's, and the row stays `Not verified` this week even when sessions have already run.
 - The one sentence linking the testing plan is required once on the index and once in the release block, per S16; a second link on the index is a shortfall only when it duplicates the same row.

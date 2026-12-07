@@ -14,28 +14,28 @@ The sprint still runs around both, so the plan, the Sprint Review, `REL-08`, the
 ## Authoritative sources
 
 All paths are in the course-materials submodule, pinned at itpd commit `753d81e9c8b7b78261674c8d4836ef4e4b01d583`.
-If the checked-out submodule differs from that commit, read each file with `git -C A8/itpd show 753d81e9c8b7b78261674c8d4836ef4e4b01d583:<path>`.
+If the checked-out submodule differs from that commit, read each file with `git -C assignments/A8/itpd show 753d81e9c8b7b78261674c8d4836ef4e4b01d583:<path>`.
 
-- `A8/itpd/assignments/assignment-8.md` — the student-facing brief: Parts 1–13, What Good Looks Like, the repository report contents, the Moodle report contents, the submission procedure, and the checklist.
-- `A8/itpd/requirements/usability-testing-requirements.md` — the test record, the participants, the tasks, the protocol, the instruments, the instrumentation, the analysis, the consent, the private data repository, the public evidence, the Week 8 results and findings, the triage, and the Week 8 execution.
-- `A8/itpd/requirements/configuration-management-requirements.md` — the plan and the review: where both live, the five item groups, the `CFG-nn` fields, the connections, the goal-based evaluation, the recommendation, and the public review.
-- `A8/itpd/requirements/weekly-report-requirements.md` — the run-week and review-week weekly public report, the AI usage report, declaring deviations, and the Moodle PDF.
-- `A8/itpd/requirements/quality-requirements-requirements.md` — the `QR-nn` file, the `QRT-nn` test and its levels, the manual test whose `**Runs at:**` names a `UT-nn`, and the interaction-capability rule that makes it the expected manual test.
-- `A8/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` with `## Sprints` and `## Quality Requirement Testing Plan`; the `**Due:**`, `**Sprint Backlog:**`, `**Planned Velocity:**`, and `**Actual Velocity:**` fields; the `#### REL-08` block with `**Released:**` and `**Checked QRs:**`; and the threshold of success.
-- `A8/itpd/requirements/sprint-ceremonies-requirements.md` — sprint planning, product backlog refinement, estimation, the Sprint Review, and the retrospective with its four sections, row counts, and columns.
-- `A8/itpd/requirements/customer-meetings-requirements.md` — the weekly meeting as the Sprint Review, the run week's showing rules, the permission questions, the script, the report's `## Previous action points` and `## Previous open questions`, and the transcript.
-- `A8/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, the release title, and the upgrade note that ends with the `Full changelog` line.
-- `A8/itpd/requirements/repository-requirements.md` — the link check and its exclusions, the environments and the university VM, the configuration and sensitive information, the sensitive-data incident response, and the private usability-data repository.
-- `A8/itpd/requirements/task-issues-requirements.md` — the `Task` issue type, its `### Requirements` section, its acceptance criteria, and the pull request that closes it.
-- `A8/itpd/requirements/issue-tracking-requirements.md` — scheduling as the sprint's GitHub milestone, the `Responsible` and `Accountable` fields, the `Priority` field, and the matching assignees.
-- `A8/itpd/requirements/risks-requirements.md` — `docs/risks.md`, a risk's fields, its ratings, and its response and contingency.
-- `A8/itpd/requirements/glossary-requirements.md` — `docs/glossary.md`, the term's heading, and its one-sentence definition.
-- `A8/itpd/requirements/general-requirements.md` — artifact and measurement terms, the `reports/week-NN/` versus `docs/` split, the identifier rules including `CFG-nn` and the finding citation, and traceability into Week 9.
-- `A8/itpd/requirements/agent-instructions-requirements.md` — the team's root `AGENTS.md`, read as an AI trace, and the Week 8 rule that it links `docs/configuration-plan.md`.
-- `A8/itpd/guides/configuration-management.md` — the method for the baseline, the inventory, the connections, the goals, the tradeoffs, and the sanitized publication.
-- `A8/itpd/guides/usability-testing.md` — the method for the sessions, the results, and the triage.
-- `A8/itpd/course/syllabus.md` — the Week 8 objectives and deliverables, the Saturday 21 November deadline, and the Week 9 deadline.
-- `A8/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the deadline policy.
+- `assignments/A8/itpd/assignments/assignment-8.md` — the student-facing brief: Parts 1–13, What Good Looks Like, the repository report contents, the Moodle report contents, the submission procedure, and the checklist.
+- `assignments/A8/itpd/requirements/usability-testing-requirements.md` — the test record, the participants, the tasks, the protocol, the instruments, the instrumentation, the analysis, the consent, the private data repository, the public evidence, the Week 8 results and findings, the triage, and the Week 8 execution.
+- `assignments/A8/itpd/requirements/configuration-management-requirements.md` — the plan and the review: where both live, the five item groups, the `CFG-nn` fields, the connections, the goal-based evaluation, the recommendation, and the public review.
+- `assignments/A8/itpd/requirements/weekly-report-requirements.md` — the run-week and review-week weekly public report, the AI usage report, declaring deviations, and the Moodle PDF.
+- `assignments/A8/itpd/requirements/quality-requirements-requirements.md` — the `QR-nn` file, the `QRT-nn` test and its levels, the manual test whose `**Runs at:**` names a `UT-nn`, and the interaction-capability rule that makes it the expected manual test.
+- `assignments/A8/itpd/requirements/planning-requirements.md` — `docs/project-plan.md` with `## Sprints` and `## Quality Requirement Testing Plan`; the `**Due:**`, `**Sprint Backlog:**`, `**Planned Velocity:**`, and `**Actual Velocity:**` fields; the `#### REL-08` block with `**Released:**` and `**Checked QRs:**`; and the threshold of success.
+- `assignments/A8/itpd/requirements/sprint-ceremonies-requirements.md` — sprint planning, product backlog refinement, estimation, the Sprint Review, and the retrospective with its four sections, row counts, and columns.
+- `assignments/A8/itpd/requirements/customer-meetings-requirements.md` — the weekly meeting as the Sprint Review, the run week's showing rules, the permission questions, the script, the report's `## Previous action points` and `## Previous open questions`, and the transcript.
+- `assignments/A8/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, tags and their protection, the release title, and the upgrade note that ends with the `Full changelog` line.
+- `assignments/A8/itpd/requirements/repository-requirements.md` — the link check and its exclusions, the environments and the university VM, the configuration and sensitive information, the sensitive-data incident response, and the private usability-data repository.
+- `assignments/A8/itpd/requirements/task-issues-requirements.md` — the `Task` issue type, its `### Requirements` section, its acceptance criteria, and the pull request that closes it.
+- `assignments/A8/itpd/requirements/issue-tracking-requirements.md` — scheduling as the sprint's GitHub milestone, the `Responsible` and `Accountable` fields, the `Priority` field, and the matching assignees.
+- `assignments/A8/itpd/requirements/risks-requirements.md` — `docs/risks.md`, a risk's fields, its ratings, and its response and contingency.
+- `assignments/A8/itpd/requirements/glossary-requirements.md` — `docs/glossary.md`, the term's heading, and its one-sentence definition.
+- `assignments/A8/itpd/requirements/general-requirements.md` — artifact and measurement terms, the `reports/week-NN/` versus `docs/` split, the identifier rules including `CFG-nn` and the finding citation, and traceability into Week 9.
+- `assignments/A8/itpd/requirements/agent-instructions-requirements.md` — the team's root `AGENTS.md`, read as an AI trace, and the Week 8 rule that it links `docs/configuration-plan.md`.
+- `assignments/A8/itpd/guides/configuration-management.md` — the method for the baseline, the inventory, the connections, the goals, the tradeoffs, and the sanitized publication.
+- `assignments/A8/itpd/guides/usability-testing.md` — the method for the sessions, the results, and the triage.
+- `assignments/A8/itpd/course/syllabus.md` — the Week 8 objectives and deliverables, the Saturday 21 November deadline, and the Week 9 deadline.
+- `assignments/A8/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the deadline policy.
 
 Apply every rule marked `**Since: W1**` through `**Since: W8**`.
 No rule in the pinned materials carries a `**Since: W9**` marker, so nothing is excluded by a later marker; the Week 9 pitch deck, the final reflection, and the final repository state are not Assignment 8 deliverables, and their absence is never a shortfall except where the Week 9 handoff names them.
@@ -44,7 +44,7 @@ No rule in the pinned materials carries a `**Since: W9**` marker, so nothing is 
 
 - Report title: `# Assignment 8 Compliance Feedback`
 - Week: `W8`
-- Course materials: `A8/itpd` at `753d81e9c8b7b78261674c8d4836ef4e4b01d583`
+- Course materials: `assignments/A8/itpd` at `753d81e9c8b7b78261674c8d4836ef4e4b01d583`
 - Primary index artifact: `reports/week-08/README.md` at the snapshot, as named in Assignment Report In The Repository and in Moodle item 3 of `assignment-8.md`.
 - Week window: from Friday 13 November 2026, 00:00 Innopolis time, `2026-11-13T00:00:00+03:00`.
   The syllabus gives the Week 8 class week as 13 to 19 November 2026; the submission is due on Saturday 21 November, and the window runs from that Friday to `ISSUE_CUTOFF`.

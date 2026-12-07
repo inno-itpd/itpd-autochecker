@@ -15,22 +15,22 @@ The final report, the reflection, `handoff.md`, and the final repository state a
 ## Authoritative sources
 
 All paths are in the course-materials submodule, pinned at itpd commit `33e889a8617d04a1c31c4ab395c75cf15224ad4e`.
-If the checked-out submodule differs from that commit, read each file with `git -C A10/itpd show 33e889a8617d04a1c31c4ab395c75cf15224ad4e:<path>`.
+If the checked-out submodule differs from that commit, read each file with `git -C assignments/A10/itpd show 33e889a8617d04a1c31c4ab395c75cf15224ad4e:<path>`.
 
-- `A10/itpd/assignments/assignment-10.md` — the student-facing brief: Parts 1–6, What Good Looks Like, the repository report, the Moodle report, the submission procedure, and the checklist.
-- `A10/itpd/requirements/customer-meetings-requirements.md` — the final in-person review, the handoff and its `handoff.md` rows, the 60-minute script, the meeting report, and the transcript.
-- `A10/itpd/requirements/weekly-report-requirements.md` — the final report, the threshold-of-success results table, the project reflection, the AI usage report, declaring deviations, and the Submission 10 wrapper.
-- `A10/itpd/requirements/repository-requirements.md` — the root `README.md`, permalinks and snapshots, the environments and the VM shutdown, the final repository state, and the code freeze.
-- `A10/itpd/requirements/planning-requirements.md` — the `SPRINT-10` plan, the `#### REL-10` block, the release fields, the milestones, and the threshold of success.
-- `A10/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, the protected tag, the release body, and the final release.
-- `A10/itpd/requirements/user-acceptance-tests-requirements.md` — the handoff UAT session, the test record's `SPRINT-10` column and run rows, and the missing-handoff rule.
-- `A10/itpd/requirements/visibility-requirements.md` — the Week 10 privacy rules and deleting private usability data.
-- `A10/itpd/requirements/sprint-ceremonies-requirements.md` — the final sprint planning, refinement, retrospective, and its final-sprint rule.
-- `A10/itpd/requirements/issue-tracking-requirements.md` — the final issue disposition, the milestone closes, and the handoff's Issues-page link.
-- `A10/itpd/requirements/general-requirements.md` — the final report and reflection terms, artifact locations, and traceability into Week 10.
-- `A10/itpd/guides/final-sprints.md` — the method for planning Sprint 10, releasing the MVP, conducting the handoff, recording the results, writing the reflection, and closing the sprint.
-- `A10/itpd/course/syllabus.md` — the Week 10 objectives and deliverables, the Friday 27 November to Thursday 3 December class week, the Sunday 6 December deadline, and the Week 11 exam.
-- `A10/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the deadline policy.
+- `assignments/A10/itpd/assignments/assignment-10.md` — the student-facing brief: Parts 1–6, What Good Looks Like, the repository report, the Moodle report, the submission procedure, and the checklist.
+- `assignments/A10/itpd/requirements/customer-meetings-requirements.md` — the final in-person review, the handoff and its `handoff.md` rows, the 60-minute script, the meeting report, and the transcript.
+- `assignments/A10/itpd/requirements/weekly-report-requirements.md` — the final report, the threshold-of-success results table, the project reflection, the AI usage report, declaring deviations, and the Submission 10 wrapper.
+- `assignments/A10/itpd/requirements/repository-requirements.md` — the root `README.md`, permalinks and snapshots, the environments and the VM shutdown, the final repository state, and the code freeze.
+- `assignments/A10/itpd/requirements/planning-requirements.md` — the `SPRINT-10` plan, the `#### REL-10` block, the release fields, the milestones, and the threshold of success.
+- `assignments/A10/itpd/requirements/releases-requirements.md` — `CHANGELOG.md`, Semantic Versioning, the protected tag, the release body, and the final release.
+- `assignments/A10/itpd/requirements/user-acceptance-tests-requirements.md` — the handoff UAT session, the test record's `SPRINT-10` column and run rows, and the missing-handoff rule.
+- `assignments/A10/itpd/requirements/visibility-requirements.md` — the Week 10 privacy rules and deleting private usability data.
+- `assignments/A10/itpd/requirements/sprint-ceremonies-requirements.md` — the final sprint planning, refinement, retrospective, and its final-sprint rule.
+- `assignments/A10/itpd/requirements/issue-tracking-requirements.md` — the final issue disposition, the milestone closes, and the handoff's Issues-page link.
+- `assignments/A10/itpd/requirements/general-requirements.md` — the final report and reflection terms, artifact locations, and traceability into Week 10.
+- `assignments/A10/itpd/guides/final-sprints.md` — the method for planning Sprint 10, releasing the MVP, conducting the handoff, recording the results, writing the reflection, and closing the sprint.
+- `assignments/A10/itpd/course/syllabus.md` — the Week 10 objectives and deliverables, the Friday 27 November to Thursday 3 December class week, the Sunday 6 December deadline, and the Week 11 exam.
+- `assignments/A10/itpd/course/rules.md` — the course contract, the AI policy, the submission channel, and the deadline policy.
 
 Apply every rule marked `**Since: W1**` through `**Since: W10**`.
 No later marker exists in the pinned materials: Week 11 is the final exam and the individual reflection and peer evaluation, and their absence is never an Assignment 10 shortfall.
@@ -39,7 +39,7 @@ No later marker exists in the pinned materials: Week 11 is the final exam and th
 
 - Report title: `# Assignment 10 Compliance Feedback`
 - Week: `W10`
-- Course materials: `A10/itpd` at `33e889a8617d04a1c31c4ab395c75cf15224ad4e`
+- Course materials: `assignments/A10/itpd` at `33e889a8617d04a1c31c4ab395c75cf15224ad4e`
 - Primary index artifact: `reports/week-10/README.md` at the snapshot, as named in Assignment Report In The Repository and in Moodle item 2 of `assignment-10.md`.
 - Week window: from Friday 27 November 2026, 00:00 Innopolis time, `2026-11-27T00:00:00+03:00`.
   The syllabus gives the Week 10 class week as 27 November to 3 December 2026; `SPRINT-10` starts on Monday 30 November 2026, and the window runs from that Friday to `ISSUE_CUTOFF`.

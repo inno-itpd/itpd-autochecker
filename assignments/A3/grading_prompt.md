@@ -9,29 +9,29 @@ This file states only what is specific to Assignment 3 and does not repeat those
 ## Authoritative sources
 
 All paths are in the course-materials submodule, pinned at itpd commit `23b22a6d637c0ac9c6a3350b377ae333cb42a082`.
-If the checked-out submodule differs from that commit, read each file with `git -C A3/itpd show 23b22a6d637c0ac9c6a3350b377ae333cb42a082:<path>`.
+If the checked-out submodule differs from that commit, read each file with `git -C assignments/A3/itpd show 23b22a6d637c0ac9c6a3350b377ae333cb42a082:<path>`.
 
-- `A3/itpd/assignments/assignment-3.md` — the student-facing brief: Parts 1–10, What Good Looks Like, the repository report contents, the Moodle PDF contents, the submission procedure, and the checklist.
-- `A3/itpd/requirements/general-requirements.md` — where artifacts live, the identifier rules for `TOS-nn`, `RISK-nn`, `SPRINT-nn`, `MLS-nn`, and `REL-nn`, and traceability into later weeks.
-- `A3/itpd/requirements/planning-requirements.md` — the plan and the threshold: where each lives, `docs/project-plan.md` with `## Milestones`, `## Sprints`, and `## Progress Monitoring`, the seven sprints and their `REL-nn`, `docs/threshold-of-success.md` with its `TOS-nn` sections and the statements table.
-- `A3/itpd/requirements/risks-requirements.md` — the register, the summary table, the risk sentence, its fields, the ratings, the response, and checking and settling.
-- `A3/itpd/requirements/definition-of-done-requirements.md` — `docs/definition-of-done.md` and its three sections.
-- `A3/itpd/requirements/issue-tracking-requirements.md` — opening issues, linking a file from an issue, the `Responsible` and `Accountable` issue fields, scheduling with the sprint's GitHub milestone, the assignees, and the public GitHub project.
-- `A3/itpd/requirements/pull-requests-requirements.md` — how a change gets in, the reviewer, the checks before a merge, and the pull request template.
-- `A3/itpd/requirements/task-issues-requirements.md` — task issues, the `Story` field, task acceptance criteria, and closing a task.
-- `A3/itpd/requirements/user-stories-requirements.md` — stories, acceptance criteria, MoSCoW priorities, where stories live, and the `Responsible` and `Accountable` values on a story.
-- `A3/itpd/requirements/minimum-usable-product-requirements.md` — where the candidate lives, the candidate, and building, delivering, and releasing it.
-- `A3/itpd/requirements/customer-meetings-requirements.md` — every meeting, showing working software, the permission questions, the script, the report, and the transcript.
-- `A3/itpd/requirements/decisions-requirements.md` — the decision entry, its fields, what cites it, and reversing it.
-- `A3/itpd/requirements/assumptions-requirements.md` — the assumption entry, so that an action point's outcome carried into an `ASM-nn` can be read.
-- `A3/itpd/requirements/releases-requirements.md` — where the changelog lives, its format, versioning and tags, and cutting a release.
-- `A3/itpd/requirements/repository-requirements.md` — the root README, setup and run instructions, the documentation site, contributing, continuous integration, action pinning, permalinks and snapshots, and configuration.
-- `A3/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only, and screenshot sanitization.
-- `A3/itpd/requirements/weekly-report-requirements.md` — the weekly public report, the AI usage report, declaring deviations, and the Moodle PDF.
-- `A3/itpd/course/rules.md` — the course contract, the AI policy, the deadline pair, and the submission channel.
-- `A3/itpd/course/syllabus.md` — the Week 3 deliverables and minima, and the Week 3 hard deadline.
-- `A3/itpd/guides/planning-and-tracking.md`, `A3/itpd/guides/validating-with-the-customer.md`, and `A3/itpd/guides/user-stories-and-prototyping.md` — the method, used to judge quality and never as extra requirements.
-- `A3/itpd/AGENTS.md` — course terminology and the `docs/` destination map for Week 3.
+- `assignments/A3/itpd/assignments/assignment-3.md` — the student-facing brief: Parts 1–10, What Good Looks Like, the repository report contents, the Moodle PDF contents, the submission procedure, and the checklist.
+- `assignments/A3/itpd/requirements/general-requirements.md` — where artifacts live, the identifier rules for `TOS-nn`, `RISK-nn`, `SPRINT-nn`, `MLS-nn`, and `REL-nn`, and traceability into later weeks.
+- `assignments/A3/itpd/requirements/planning-requirements.md` — the plan and the threshold: where each lives, `docs/project-plan.md` with `## Milestones`, `## Sprints`, and `## Progress Monitoring`, the seven sprints and their `REL-nn`, `docs/threshold-of-success.md` with its `TOS-nn` sections and the statements table.
+- `assignments/A3/itpd/requirements/risks-requirements.md` — the register, the summary table, the risk sentence, its fields, the ratings, the response, and checking and settling.
+- `assignments/A3/itpd/requirements/definition-of-done-requirements.md` — `docs/definition-of-done.md` and its three sections.
+- `assignments/A3/itpd/requirements/issue-tracking-requirements.md` — opening issues, linking a file from an issue, the `Responsible` and `Accountable` issue fields, scheduling with the sprint's GitHub milestone, the assignees, and the public GitHub project.
+- `assignments/A3/itpd/requirements/pull-requests-requirements.md` — how a change gets in, the reviewer, the checks before a merge, and the pull request template.
+- `assignments/A3/itpd/requirements/task-issues-requirements.md` — task issues, the `Story` field, task acceptance criteria, and closing a task.
+- `assignments/A3/itpd/requirements/user-stories-requirements.md` — stories, acceptance criteria, MoSCoW priorities, where stories live, and the `Responsible` and `Accountable` values on a story.
+- `assignments/A3/itpd/requirements/minimum-usable-product-requirements.md` — where the candidate lives, the candidate, and building, delivering, and releasing it.
+- `assignments/A3/itpd/requirements/customer-meetings-requirements.md` — every meeting, showing working software, the permission questions, the script, the report, and the transcript.
+- `assignments/A3/itpd/requirements/decisions-requirements.md` — the decision entry, its fields, what cites it, and reversing it.
+- `assignments/A3/itpd/requirements/assumptions-requirements.md` — the assumption entry, so that an action point's outcome carried into an `ASM-nn` can be read.
+- `assignments/A3/itpd/requirements/releases-requirements.md` — where the changelog lives, its format, versioning and tags, and cutting a release.
+- `assignments/A3/itpd/requirements/repository-requirements.md` — the root README, setup and run instructions, the documentation site, contributing, continuous integration, action pinning, permalinks and snapshots, and configuration.
+- `assignments/A3/itpd/requirements/visibility-requirements.md` — what is public, what is Moodle only, and screenshot sanitization.
+- `assignments/A3/itpd/requirements/weekly-report-requirements.md` — the weekly public report, the AI usage report, declaring deviations, and the Moodle PDF.
+- `assignments/A3/itpd/course/rules.md` — the course contract, the AI policy, the deadline pair, and the submission channel.
+- `assignments/A3/itpd/course/syllabus.md` — the Week 3 deliverables and minima, and the Week 3 hard deadline.
+- `assignments/A3/itpd/guides/planning-and-tracking.md`, `assignments/A3/itpd/guides/validating-with-the-customer.md`, and `assignments/A3/itpd/guides/user-stories-and-prototyping.md` — the method, used to judge quality and never as extra requirements.
+- `assignments/A3/itpd/AGENTS.md` — course terminology and the `docs/` destination map for Week 3.
 
 Apply every rule marked `**Since: W1**`, `**Since: W2**`, or `**Since: W3**`.
 These `**Since: W4**` rules do not apply: product-code CI, the Definition of Done item that names it, the in-repository tracker's Week 4 rules, and the Week 4 architecture, quality, and testing items.
@@ -40,7 +40,7 @@ These `**Since: W4**` rules do not apply: product-code CI, the Definition of Don
 
 - Report title: `# Assignment 3 Compliance Feedback`
 - Week: `W3`
-- Course materials: `A3/itpd` at `23b22a6d637c0ac9c6a3350b377ae333cb42a082`
+- Course materials: `assignments/A3/itpd` at `23b22a6d637c0ac9c6a3350b377ae333cb42a082`
 - Primary index artifact: `reports/week-03/README.md` at the snapshot, as named in Assignment Report In The Repository and in Moodle item 3 of `assignment-3.md`.
 - Soft deadline: Thursday 15 October 2026, 23:59.
 - Hard deadline: Saturday 17 October 2026, 23:59, as `course/syllabus.md` and `assignments/assignment-3.md` state it.

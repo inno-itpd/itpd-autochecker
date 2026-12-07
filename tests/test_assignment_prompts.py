@@ -5,7 +5,7 @@ import re
 
 import pytest
 
-from tests.conftest import ROOT
+from tests.conftest import ASSIGNMENTS, ROOT
 from tools.autochecker.assignment_config import ASSIGNMENT_CONFIG, issue_cutoff_for
 
 SEGMENT_LINE = re.compile(r"^- S(\d+): (.+)$", re.MULTILINE)
@@ -77,7 +77,7 @@ def _syllabus_hard_deadlines(text: str) -> dict[int, str]:
 
 @pytest.mark.parametrize("assignment", sorted(ASSIGNMENT_CONFIG))
 def test_prompt_segments_match_config(assignment: str) -> None:
-    text = (ROOT / assignment / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / assignment / "grading_prompt.md").read_text(encoding="utf-8")
     expected = {
         num: definition["name"]
         for num, definition in ASSIGNMENT_CONFIG[assignment]["segment_defs"].items()
@@ -97,7 +97,7 @@ def test_prompt_segments_match_config(assignment: str) -> None:
 
 @pytest.mark.parametrize("assignment", sorted(ASSIGNMENT_CONFIG))
 def test_semantic_dimensions_match_the_prompt_section(assignment: str) -> None:
-    text = (ROOT / assignment / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / assignment / "grading_prompt.md").read_text(encoding="utf-8")
     configured = list(ASSIGNMENT_CONFIG[assignment].get("semantic_dimensions", []))
     if SEMANTIC_SECTION not in text:
         assert configured == [], f"{assignment} configures semantic_dimensions but its prompt has no semantic section"
@@ -111,7 +111,7 @@ def test_semantic_dimensions_match_the_prompt_section(assignment: str) -> None:
 
 @pytest.mark.parametrize("assignment", sorted(ASSIGNMENT_CONFIG))
 def test_extractor_wrapper_exists(assignment: str) -> None:
-    wrapper = (ROOT / assignment / "extract_feedback.py").read_text(encoding="utf-8")
+    wrapper = (ASSIGNMENTS / assignment / "extract_feedback.py").read_text(encoding="utf-8")
     assert f'ASSIGNMENT = "{assignment}"' in wrapper
 
 
@@ -164,65 +164,65 @@ def test_a4_effective_deadline_carries_the_extension() -> None:
 
 
 def test_a2_prompt_carries_the_config_issue_cutoff() -> None:
-    text = (ROOT / "A2" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A2" / "grading_prompt.md").read_text(encoding="utf-8")
     assert ASSIGNMENT_CONFIG["A2"]["issue_cutoff"] in text
 
 
 def test_a3_prompt_carries_the_config_issue_cutoff() -> None:
-    text = (ROOT / "A3" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A3" / "grading_prompt.md").read_text(encoding="utf-8")
     assert ASSIGNMENT_CONFIG["A3"]["issue_cutoff"] in text
 
 
 def test_a4_prompt_carries_every_effective_cutoff() -> None:
-    text = (ROOT / "A4" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A4" / "grading_prompt.md").read_text(encoding="utf-8")
     assert ASSIGNMENT_CONFIG["A4"]["issue_cutoff"] in text
     assert ASSIGNMENT_CONFIG["A4"]["team_issue_cutoffs"][A4_TEAM_2] in text
     assert A4_TEAM_2 in text
 
 
 def test_a5_prompt_carries_the_config_issue_cutoff() -> None:
-    text = (ROOT / "A5" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A5" / "grading_prompt.md").read_text(encoding="utf-8")
     assert ASSIGNMENT_CONFIG["A5"]["issue_cutoff"] in text
 
 
 def test_a6_prompt_carries_the_config_issue_cutoff() -> None:
-    text = (ROOT / "A6" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A6" / "grading_prompt.md").read_text(encoding="utf-8")
     assert ASSIGNMENT_CONFIG["A6"]["issue_cutoff"] in text
     assert ASSIGNMENT_CONFIG["A6"]["week_window_start"] in text
 
 
 def test_a7_prompt_carries_the_config_issue_cutoff() -> None:
-    text = (ROOT / "A7" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A7" / "grading_prompt.md").read_text(encoding="utf-8")
     assert ASSIGNMENT_CONFIG["A7"]["issue_cutoff"] in text
     assert ASSIGNMENT_CONFIG["A7"]["week_window_start"] in text
 
 
 def test_a8_prompt_carries_the_config_issue_cutoff() -> None:
-    text = (ROOT / "A8" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A8" / "grading_prompt.md").read_text(encoding="utf-8")
     assert ASSIGNMENT_CONFIG["A8"]["issue_cutoff"] in text
     assert ASSIGNMENT_CONFIG["A8"]["week_window_start"] in text
 
 
 def test_a9_prompt_carries_the_config_issue_cutoff() -> None:
-    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
     assert ASSIGNMENT_CONFIG["A9"]["issue_cutoff"] in text
     assert ASSIGNMENT_CONFIG["A9"]["week_window_start"] in text
 
 
 def test_a10_prompt_carries_the_config_issue_cutoff() -> None:
-    text = (ROOT / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
     assert ASSIGNMENT_CONFIG["A10"]["issue_cutoff"] in text
     assert ASSIGNMENT_CONFIG["A10"]["week_window_start"] in text
 
 
 def test_a10_prompt_is_not_a_draft() -> None:
-    text = (ROOT / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
     assert "TODO" not in text
     assert "Draft scaffold" not in text
 
 
 def test_a10_final_report_sections_are_in_order() -> None:
-    text = (ROOT / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
     section = _segment(text, "S16")
     order = [
         "`## Summary`",
@@ -240,7 +240,7 @@ def test_a10_final_report_sections_are_in_order() -> None:
 
 
 def test_a10_deletion_and_shutdown_belong_to_s13() -> None:
-    text = (ROOT / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
     section = _segment(text, "S13")
     for needle in (
         "private usability-data repository",
@@ -252,7 +252,7 @@ def test_a10_deletion_and_shutdown_belong_to_s13() -> None:
 
 
 def test_a10_sprint_close_carries_the_final_disposition() -> None:
-    text = (ROOT / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A10" / "grading_prompt.md").read_text(encoding="utf-8")
     section = _segment(text, "S11")
     for needle in (
         "there is no later sprint",
@@ -264,17 +264,17 @@ def test_a10_sprint_close_carries_the_final_disposition() -> None:
 
 
 def test_a9_prompt_asks_the_three_permission_questions() -> None:
-    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
     assert "five permission questions" not in text
     assert "The first agenda part asks the three permission questions" in text
     assert "The three permission questions are per meeting" in text
-    requirement = ROOT / "A9" / "itpd" / "requirements" / "customer-meetings-requirements.md"
+    requirement = ASSIGNMENTS / "A9" / "itpd" / "requirements" / "customer-meetings-requirements.md"
     if requirement.exists():
         assert "three separate permission questions" in requirement.read_text(encoding="utf-8")
 
 
 def test_a9_collector_commands_keep_issue_fields_a_separate_mode() -> None:
-    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
     commands = [
         line
         for line in text.splitlines()
@@ -287,7 +287,7 @@ def test_a9_collector_commands_keep_issue_fields_a_separate_mode() -> None:
 
 
 def test_a9_raw_issue_fallback_uses_the_gh_field_names() -> None:
-    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
     lines = text.splitlines()
     start = next(index for index, line in enumerate(lines) if "gh issue list" in line)
     command = " ".join(lines[start : start + 2])
@@ -296,7 +296,7 @@ def test_a9_raw_issue_fallback_uses_the_gh_field_names() -> None:
 
 
 def test_a9_threshold_projection_matches_both_field_styles() -> None:
-    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
     command = next(
         line
         for line in text.splitlines()
@@ -319,7 +319,7 @@ def test_a9_threshold_projection_matches_both_field_styles() -> None:
 
 
 def test_a9_milestone_close_belongs_to_s12() -> None:
-    text = (ROOT / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A9" / "grading_prompt.md").read_text(encoding="utf-8")
     s11 = next(line for line in text.splitlines() if line.startswith("S11 owns "))
     s12 = next(line for line in text.splitlines() if line.startswith("S12 owns "))
     assert "milestone's close" not in s11
@@ -329,15 +329,15 @@ def test_a9_milestone_close_belongs_to_s12() -> None:
 
 @pytest.mark.parametrize("assignment", sorted(ASSIGNMENT_CONFIG))
 def test_prompt_carries_the_pinned_course_commit(assignment: str) -> None:
-    text = (ROOT / assignment / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / assignment / "grading_prompt.md").read_text(encoding="utf-8")
     assert ASSIGNMENT_CONFIG[assignment]["course_commit"] in text
 
 
 def test_a3_sprint_hard_deadlines_match_the_syllabus() -> None:
-    prompt = (ROOT / "A3" / "grading_prompt.md").read_text(encoding="utf-8")
+    prompt = (ASSIGNMENTS / "A3" / "grading_prompt.md").read_text(encoding="utf-8")
     assert _prompt_sprint_deadlines(prompt) == A3_SPRINT_HARD_DEADLINES
 
-    syllabus = ROOT / "A3" / "itpd" / "course" / "syllabus.md"
+    syllabus = ASSIGNMENTS / "A3" / "itpd" / "course" / "syllabus.md"
     if not syllabus.exists():
         return
     deadlines = _syllabus_hard_deadlines(syllabus.read_text(encoding="utf-8"))
@@ -348,7 +348,7 @@ def test_a3_sprint_hard_deadlines_match_the_syllabus() -> None:
 
 @pytest.mark.parametrize("stale_date", sorted(A3_STALE_SPRINT_DEADLINES))
 def test_a3_sprint_deadlines_reject_a_restored_soft_date(stale_date: str) -> None:
-    prompt = (ROOT / "A3" / "grading_prompt.md").read_text(encoding="utf-8")
+    prompt = (ASSIGNMENTS / "A3" / "grading_prompt.md").read_text(encoding="utf-8")
     hard_date = A3_STALE_SPRINT_DEADLINES[stale_date]
     assert hard_date in _s2_guardrails(prompt)
     restored = prompt.replace(hard_date, stale_date)
@@ -357,7 +357,7 @@ def test_a3_sprint_deadlines_reject_a_restored_soft_date(stale_date: str) -> Non
 
 
 def test_a4_sprint_due_dates_match_the_assignment() -> None:
-    prompt = (ROOT / "A4" / "grading_prompt.md").read_text(encoding="utf-8")
+    prompt = (ASSIGNMENTS / "A4" / "grading_prompt.md").read_text(encoding="utf-8")
     section = prompt.split("### S1 ", 1)[1].split("\n### ", 1)[0]
     assert "`SPRINT-04`" in section
     assert "`SPRINT-05` to `SPRINT-09`" in section
@@ -366,7 +366,7 @@ def test_a4_sprint_due_dates_match_the_assignment() -> None:
     for due in A4_LATER_SPRINT_DUE_DATES.values():
         assert due in section
 
-    assignment = ROOT / "A4" / "itpd" / "assignments" / "assignment-4.md"
+    assignment = ASSIGNMENTS / "A4" / "itpd" / "assignments" / "assignment-4.md"
     if not assignment.exists():
         return
     text = assignment.read_text(encoding="utf-8")
@@ -376,7 +376,7 @@ def test_a4_sprint_due_dates_match_the_assignment() -> None:
 
 
 def test_a4_cutoff_is_not_the_original_saturday() -> None:
-    prompt = (ROOT / "A4" / "grading_prompt.md").read_text(encoding="utf-8")
+    prompt = (ASSIGNMENTS / "A4" / "grading_prompt.md").read_text(encoding="utf-8")
     assert "2026-10-24T23:59:59" not in prompt
     assert "2026-10-25T23:59:59+03:00" in prompt
     assert "2026-10-26T23:59:59+03:00" in prompt
@@ -386,7 +386,7 @@ def test_a4_cutoff_is_not_the_original_saturday() -> None:
 def test_a3_markdown_has_no_stale_sprint_deadlines() -> None:
     offenders = [
         f"{path.relative_to(ROOT)}: {stale_date}"
-        for path in sorted((ROOT / "A3").rglob("*.md"))
+        for path in sorted((ASSIGNMENTS / "A3").rglob("*.md"))
         for stale_date in A3_STALE_SPRINT_DEADLINES
         if stale_date in path.read_text(encoding="utf-8")
     ]
@@ -467,7 +467,7 @@ def _segment(text: str, number: str) -> str:
     ],
 )
 def test_a4_prompt_carries_the_regrade_checks(segment: str, needles: tuple[str, ...]) -> None:
-    text = (ROOT / "A4" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ASSIGNMENTS / "A4" / "grading_prompt.md").read_text(encoding="utf-8")
     section = _segment(text, segment)
     for needle in needles:
         assert needle in section, f"{segment}: missing {needle!r}"

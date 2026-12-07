@@ -67,7 +67,7 @@ Follow the operator request to choose one of these modes:
    If it fails, stop: a semantic pass needs a valid report.
 
 2. Read `docs/semantic-feedback-format.md`.
-3. Read only the `## Semantic feedback` section of `{ASSIGNMENT_DIR}/grading_prompt.md`.
+3. Read only the `## Semantic feedback` section of `assignments/{ASSIGNMENT_DIR}/grading_prompt.md`.
    Find it with `rg -n '^## Semantic feedback$'`, then read from that line to the next `##` heading.
    The dimension definitions, the adequacy questions, and the probes live there; do not read the whole grading prompt.
 4. Read the report once.

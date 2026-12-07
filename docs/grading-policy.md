@@ -1,7 +1,7 @@
 # Grading Policy
 
 This document is the authoritative source for general grading policy in this repository.
-It applies to every assignment unless the assignment's `A<N>/grading_prompt.md` explicitly overrides it.
+It applies to every assignment unless the assignment's `assignments/A<N>/grading_prompt.md` explicitly overrides it.
 
 ## Purpose and scope
 
@@ -16,8 +16,8 @@ It applies to every assignment unless the assignment's `A<N>/grading_prompt.md` 
 
 - `docs/grading-policy.md` (this file) is the authority for general policy.
 - `docs/compliance-feedback-format.md` is the authority for the exact report format.
-- `A<N>/grading_prompt.md` is the authority for the segments, their status criteria, and the assignment-specific procedure.
-- `A<N>/itpd/` is the course repository pinned at the commit the assignment is reviewed against.
+- `assignments/A<N>/grading_prompt.md` is the authority for the segments, their status criteria, and the assignment-specific procedure.
+- `assignments/A<N>/itpd/` is the course repository pinned at the commit the assignment is reviewed against.
   It overrides the current course repository.
 
 ## Status policy

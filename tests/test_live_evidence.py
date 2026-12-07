@@ -876,7 +876,7 @@ def test_summary_cli_fails_cleanly_when_the_dumps_are_missing(tmp_path: Path) ->
 
 
 def _a2_step5() -> str:
-    text = (ROOT / "A2" / "grading_prompt.md").read_text(encoding="utf-8")
+    text = (ROOT / "assignments" / "A2" / "grading_prompt.md").read_text(encoding="utf-8")
     section = text.split("## Assignment-specific procedure deltas", 1)[1]
     step = section.split("5. Collect the live evidence", 1)[1].split("6. Judge every issue", 1)[0]
     return re.sub(r" +", " ", re.sub(r"\\\n\s+", " ", step))
