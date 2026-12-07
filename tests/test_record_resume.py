@@ -56,9 +56,9 @@ def test_done_clears_the_block_after_a_final_report(tmp_path: Path) -> None:
 
 def test_unknown_assignment_is_a_usage_error(tmp_path: Path) -> None:
     out, err, streams = calls()
-    assert run(["A10", TEAM, "--work-root", str(tmp_path)], **streams) == 2
+    assert run(["A11", TEAM, "--work-root", str(tmp_path)], **streams) == 2
     assert out == []
-    assert err == ["Error: unknown assignment A10"]
+    assert err == ["Error: unknown assignment A11"]
 
 
 def test_show_and_done_are_mutually_exclusive(tmp_path: Path) -> None:

@@ -367,7 +367,7 @@ def test_fetch_team_snapshot_skips_fetch_when_commit_is_missing(tmp_path: Path) 
 
 def test_fetch_team_snapshot_rejects_unknown_assignment(tmp_path: Path) -> None:
     with pytest.raises(SubmissionPdfError, match="unknown assignment"):
-        fetch_team_snapshot("A10", "Team 1_x_assignsubmission_file", tmp_path)
+        fetch_team_snapshot("A11", "Team 1_x_assignsubmission_file", tmp_path)
 
 
 def test_fetch_team_snapshot_rejects_missing_submission_dir(tmp_path: Path) -> None:

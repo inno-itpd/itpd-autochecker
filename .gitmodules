@@ -28,3 +28,6 @@
 [submodule "A9/itpd"]
 	path = A9/itpd
 	url = https://github.com/inno-itpd/itpd
+[submodule "A10/itpd"]
+	path = A10/itpd
+	url = https://github.com/inno-itpd/itpd

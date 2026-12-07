@@ -248,10 +248,10 @@ def test_cli_exits_one_when_a_team_is_refused(tmp_path: Path) -> None:
 def test_cli_exits_two_for_an_unknown_assignment(tmp_path: Path) -> None:
     lines: list[str] = []
 
-    exit_code = run(["A10"], root=make_root(tmp_path), out=lines.append)
+    exit_code = run(["A11"], root=make_root(tmp_path), out=lines.append)
 
     assert exit_code == 2
-    assert lines == ["ERROR: unknown assignment: A10; known: A1, A2, A3, A4, A5, A6, A7, A8, A9"]
+    assert lines == ["ERROR: unknown assignment: A11; known: A1, A10, A2, A3, A4, A5, A6, A7, A8, A9"]
 
 
 def test_cli_exits_two_for_a_missing_feedback_directory(tmp_path: Path) -> None:
@@ -289,4 +289,4 @@ def test_cli_requires_an_assignment_argument() -> None:
 
 def test_unknown_assignment_raises_the_tool_error(tmp_path: Path) -> None:
     with pytest.raises(BatchReadyError, match="unknown assignment"):
-        check_batch_ready("A10", make_root(tmp_path))
+        check_batch_ready("A11", make_root(tmp_path))

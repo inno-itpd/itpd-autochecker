@@ -235,6 +235,33 @@ ASSIGNMENT_CONFIG: dict[str, dict] = {
         },
         "semantic_dimensions": ["Results", "Handoff", "Plan", "Customer loop", "Publication"],
     },
+    "A10": {
+        "week": 10,
+        "course_commit": "33e889a8617d04a1c31c4ab395c75cf15224ad4e",
+        "primary_index": "reports/week-10/README.md",
+        "week_window_start": "2026-11-27T00:00:00+03:00",
+        "issue_cutoff": "2026-12-06T23:59:59+03:00",
+        "segment_defs": {
+            1: {"name": "Sprint plan and milestones"},
+            2: {"name": "Backlog refinement and task scheduling"},
+            3: {"name": "User-facing README"},
+            4: {"name": "Sprint 10 review and handoff script"},
+            5: {"name": "Handoff package"},
+            6: {"name": "Sprint 10 review and UAT re-run"},
+            7: {"name": "Meeting report, decisions, and transcript"},
+            8: {"name": "UAT results and run history"},
+            9: {"name": "Threshold of success results"},
+            10: {"name": "REL-10 release"},
+            11: {"name": "Sprint close and issue disposition"},
+            12: {"name": "Final repository state and code freeze"},
+            13: {"name": "Private data deletion, VM shutdown, and link cleanup"},
+            14: {"name": "Retrospective"},
+            15: {"name": "AI usage"},
+            16: {"name": "Final report and submission"},
+            17: {"name": "Project reflection"},
+        },
+        "semantic_dimensions": ["Results", "Handoff", "Plan", "Customer loop", "Publication"],
+    },
 }
 
 FEEDBACK_ROOT = "itpd-assignments-feedback"

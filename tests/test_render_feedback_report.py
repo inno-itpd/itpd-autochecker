@@ -266,7 +266,7 @@ def test_rejects_non_object_payload(tmp_path: Path) -> None:
 
 def test_rejects_unknown_assignment(tmp_path: Path) -> None:
     with pytest.raises(ValueError, match="Unknown assignment"):
-        render_feedback_report("A10", full_payload(tmp_path / "agent-compliance-feedback.md"))
+        render_feedback_report("A11", full_payload(tmp_path / "agent-compliance-feedback.md"))
 
 
 @pytest.mark.parametrize(
